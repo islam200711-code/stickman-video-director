@@ -13,3 +13,4 @@ Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual
 - 2026-12-01 · CHAR-v2 · (manual) Phase 1: Victor Hale v2 draft sheets + walk preview rendered; rig tests 22/22 pass; awaiting approval (not locked)
 - 2026-12-01 · CHAR-v2 · (manual) Phases 3–6: Ruth/Li/Alex drafts, performance controller, A–J animation test (30 s, 24 fps) rendered; awaiting approval
 - 2026-12-01 · STYLE · (manual) Visual identity v1 APPROVED by user from TEST_000; locked as channel style
+- 2026-12-01 · RESEARCH · (manual) Stage 1 trend discovery: 10 ranked topics → RESEARCH/TREND_DATABASE/2026-12-01.md; awaiting topic approval
