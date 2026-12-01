@@ -25,16 +25,16 @@ export type CharTrack = {
 };
 export type Graphic =
   | {type: 'chart'; layer: 'mid' | 'main' | 'fg' | 'screen'; x: number; y: number; w: number; h: number; data: number[]; color?: string;
-     draw: [number, number]; label?: string; note?: string; count?: {from: number; to: number; prefix?: string; suffix?: string; decimals?: number}}
+     draw: [number, number]; label?: string; note?: string; points?: {i: number; text: string}[]; count?: {from: number; to: number; prefix?: string; suffix?: string; decimals?: number}}
   | {type: 'map'; focus?: [number, number]; highlight: {id: string; color: string; label: string; at: number}[];
      routes?: {from: [number, number]; to: [number, number]; color: string; dashed?: boolean; draw: [number, number]; label?: string; ship?: boolean}[];
      barrier?: {a: [number, number]; b: [number, number]; draw: [number, number]; label: string}}
   | {type: 'headline'; text: string; kicker?: string; t: number; until: number}
-  | {type: 'figure'; text: string; sub?: string; x: number; y: number; t: number; until: number; color?: string;
+  | {type: 'figure'; text: string; sub?: string; x: number; y: number; t: number; until: number; color?: string; size?: number;
      count?: {from: number; to: number; prefix?: string; suffix?: string; decimals?: number; dur?: number}};
 export type Scene = {
   id: string; start: number; duration: number;
-  environment: 'boardroom' | 'trading-floor' | 'world-map' | 'paper-studio';
+  environment: 'boardroom' | 'trading-floor' | 'world-map' | 'paper-studio' | 'gold-vault';
   mood?: 'warm' | 'neutral' | 'crisis';
   camera: CamKey[];
   characters: CharTrack[];

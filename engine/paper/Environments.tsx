@@ -92,6 +92,40 @@ function TradingFloor(t: number): Layers {
   };
 }
 
+export const GoldBars: React.FC<{x: number; y: number; rows?: number; w?: number}> = ({x, y, rows = 3, w = 6}) => (<g>
+  {Array.from({length: rows}).flatMap((_, r) => Array.from({length: w - r}).map((_, i) => {
+    const bx = x + i * 58 + r * 29, by = y - r * 26;
+    return <g key={`${r}-${i}`}><path d={`M${bx},${by} l8,-24 h40 l8,24 Z`} fill="#D9A93A" stroke={C.ink} strokeWidth={2.6} strokeLinejoin="round" /><path d={`M${bx + 12},${by - 18} h30`} stroke="#F6D77A" strokeWidth={3} /></g>;
+  }))}
+</g>);
+
+function GoldVault(t: number): Layers {
+  const groundY = 650;
+  return {
+    groundY, midGroundY: 560,
+    bg: (<g>
+      <rect x={-500} y={-300} width={2400} height={1400} fill="#5E5547" />
+      {Array.from({length: 14}).map((_, i) => <rect key={i} x={-300 + i * 140} y={-100} width={136} height={900} fill={i % 2 ? '#665C4D' : '#615848'} stroke={C.ink} strokeOpacity={0.25} strokeWidth={2} />)}
+      {/* round vault door, slowly turning wheel */}
+      <circle cx={640} cy={300} r={230} fill="#8A8170" {...st} strokeWidth={4} />
+      <circle cx={640} cy={300} r={190} fill="#9C9381" {...st} />
+      <g transform={`rotate(${t * 6} 640 300)`}>{[0, 60, 120].map((a) => <rect key={a} x={630} y={170} width={20} height={260} rx={8} fill="#6F6757" {...st} transform={`rotate(${a} 640 300)`} />)}<circle cx={640} cy={300} r={36} fill="#C9A24A" {...st} /></g>
+    </g>),
+    mid: (<g>
+      <rect x={-500} y={500} width={2400} height={500} fill="#4E463B" {...st} />
+      {[-160, 1000].map((x) => <g key={x}><rect x={x} y={250} width={300} height={260} fill="#3F382F" {...st} />{[0, 1, 2].map((r) => <rect key={r} x={x} y={330 + r * 80} width={300} height={10} fill="#2E2922" />)}<GoldBars x={x + 20} y={325} rows={2} w={4} /><GoldBars x={x + 20} y={405} rows={2} w={4} /><GoldBars x={x + 20} y={485} rows={2} w={4} /></g>)}
+    </g>),
+    main: (<g><rect x={-500} y={groundY - 40} width={2400} height={600} fill="#6B6152" {...st} />
+      {[-200, 100, 400, 700, 1000, 1300].map((x) => <line key={x} x1={x} y1={groundY - 40} x2={x - 90} y2={groundY + 200} stroke={C.ink} strokeOpacity={0.15} strokeWidth={2} />)}</g>),
+    fg: (<g>
+      <rect x={330} y={575} width={620} height={40} fill="#3A342C" {...st} />
+      <rect x={350} y={615} width={24} height={140} fill="#3A342C" {...st} /><rect x={906} y={615} width={24} height={140} fill="#3A342C" {...st} />
+      <GoldBars x={400} y={575} rows={3} w={7} />
+      <path d={`M${-200},560 L${-40},560`} stroke="#C9A24A" strokeWidth={8} /><path d={`M${1320},560 L${1480},560`} stroke="#C9A24A" strokeWidth={8} />
+    </g>),
+  };
+}
+
 function MapRoom(): Layers {
   return {groundY: 760, midGroundY: 760, bg: <rect x={-600} y={-400} width={2500} height={1500} fill="#D6C7A8" />, mid: null, main: null, fg: null};
 }
@@ -105,6 +139,7 @@ export function environment(name: string, t: number): Layers {
     case 'boardroom': return Boardroom(t);
     case 'trading-floor': return TradingFloor(t);
     case 'world-map': return MapRoom();
+    case 'gold-vault': return GoldVault(t);
     default: return PaperStudio();
   }
 }

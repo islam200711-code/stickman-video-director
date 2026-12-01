@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "stage": "render",
+ "menu": "categories",
+ "category": {
+  "id": 1,
+  "name": "MONEY & FINANCE"
+ },
+ "candidates": [
+  {
+   "file": "/home/user/stickman-video-director/paper_billions/WORKFLOW/candidates/20261201-1030-cat01.json",
+   "category": 1,
+   "created": "2026-12-01T10:16:50.092Z"
+  }
+ ],
+ "activeEpisode": "EPISODE_001",
+ "episodes": {
+  "EPISODE_001": {
+   "topic": {
+    "rank": 3,
+    "title": "Gold Just Had Its Worst Year in Decades. What Happened?",
+    "subject": "The 2026 gold crash: from a $5,589 record to a 14-month low",
+    "summary": "Gold hit a record $5,589 an ounce on Jan 28, then fell about a third. It dropped below $3,500 on Nov 25 and posted its biggest November decline since 2016. The drivers were rate-hike bets, a strong dollar and forced selling during the AI rout.",
+    "why_now": "November's losses ended just days ago, and the Dec 9 Fed decision is the next catalyst.",
+    "conflict": "The 'safe haven' vs the Federal Reserve. What happens to savers who bought at the top?",
+    "revelation": "Higher interest rates make gold, which pays nothing, more expensive to hold. The 'crisis hedge' fell during a crisis.",
+    "public_interest": "High. Gold is a mass-market retail asset, and buying peaked in 2026.",
+    "visuals": [
+     "gold bars sliding down a staircase chart",
+     "dollar vs gold tug-of-war",
+     "Fed dial",
+     "vault scene"
+    ],
+    "source_reliability": "High (CNBC and Bloomberg). The exact prices differ slightly by source and time; use dated closes.",
+    "duration": "12–14 min",
+    "score": 84,
+    "score_breakdown": {
+     "relevance": 18,
+     "interest": 17,
+     "story": 16,
+     "impact": 13,
+     "visual": 13,
+     "competition": 7
+    },
+    "sources": [
+     {
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/25/gold-metals-federal-reserve-inflation.html",
+      "published": "2026-11-25"
+     },
+     {
+      "outlet": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "published": "2026-11-29"
+     },
+     {
+      "outlet": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html",
+      "published": "2026-11-19"
+     }
+    ]
+   },
+   "category": "01 MONEY & FINANCE",
+   "created": "2026-12-01T10:17:10.318Z",
+   "stage": "render",
+   "approvals": {
+    "topic": "2026-12-01T10:17:10.318Z"
+   },
+   "render": "running",
+   "voice": "Christian - Warm Documentary Narrator (KMLpM4tgKxYUlv81Ue0p, eleven_v4)",
+   "quotaNote": "needs 9624 chars, 8936 remaining"
+  }
+ },
+ "history": [
+  {
+   "t": "2026-12-01T10:12:59.779Z",
+   "event": "START"
+  },
+  {
+   "t": "2026-12-01T10:13:00.263Z",
+   "event": "START"
+  },
+  {
+   "t": "2026-12-01T10:15:08.336Z",
+   "event": "category 01 MONEY & FINANCE"
+  },
+  {
+   "t": "2026-12-01T10:16:50.093Z",
+   "event": "candidates 20261201-1030-cat01.json"
+  },
+  {
+   "t": "2026-12-01T10:17:10.318Z",
+   "event": "select #3 → EPISODE_001"
+  },
+  {
+   "t": "2026-12-01T10:17:10.843Z",
+   "event": "re-select EPISODE_001 (no duplicate)"
+  },
+  {
+   "t": "2026-12-01T10:17:11.346Z",
+   "event": "START"
+  },
+  {
+   "t": "2026-12-01T10:18:04.558Z",
+   "event": "EPISODE_001 stage → script"
+  },
+  {
+   "t": "2026-12-01T10:19:41.261Z",
+   "event": "EPISODE_001 stage → voice"
+  },
+  {
+   "t": "2026-12-01T10:19:42.413Z",
+   "event": "EPISODE_001 quota STOP"
+  },
+  {
+   "t": "2026-12-01T10:23:13.511Z",
+   "event": "EPISODE_001 stage → storyboard"
+  },
+  {
+   "t": "2026-12-01T10:25:15.425Z",
+   "event": "EPISODE_001 stage → render"
+  }
+ ]
+}

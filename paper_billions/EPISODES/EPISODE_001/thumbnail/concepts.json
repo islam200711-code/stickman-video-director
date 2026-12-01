@@ -1,0 +1,243 @@
+{
+ "selected": 1,
+ "concepts": [
+  {
+   "name": "1 \u00b7 The fall",
+   "headline_idea": "GOLD FELL 35%",
+   "why": "A single shocking number plus a shocked face plus a falling arrow means the story is readable in under a second; the gold palette pops against YouTube's white UI.",
+   "t": 2.0,
+   "scene": {
+    "id": "th1",
+    "environment": "gold-vault",
+    "mood": "crisis",
+    "camera": [
+     {
+      "t": 0,
+      "x": 560,
+      "y": 330,
+      "zoom": 1.12
+     }
+    ],
+    "characters": [
+     {
+      "id": "june",
+      "design": "retail_saver_june",
+      "scale": 1.5,
+      "y": 860,
+      "path": [
+       {
+        "t": 0,
+        "x": 1020
+       }
+      ],
+      "facing": -1,
+      "actions": [
+       {
+        "t": 0,
+        "do": "shock"
+       }
+      ],
+      "expressions": [
+       {
+        "t": 0,
+        "is": "shock"
+       }
+      ]
+     }
+    ],
+    "graphics": [
+     {
+      "type": "chart",
+      "layer": "main",
+      "x": 120,
+      "y": 250,
+      "w": 560,
+      "h": 320,
+      "color": "#C99A3B",
+      "data": [
+       4368,
+       5589,
+       3468,
+       3640
+      ],
+      "draw": [
+       0,
+       0.5
+      ],
+      "label": "GOLD $/OZ",
+      "note": "KEY PRICES"
+     }
+    ]
+   },
+   "headline": {
+    "text": "Gold fell 35%",
+    "color": "#C8372D",
+    "x": 60,
+    "y": 40,
+    "size": 104,
+    "maxWidth": 620
+   },
+   "sub": {
+    "text": "from its record",
+    "x": 90,
+    "y": 250
+   },
+   "arrow": {
+    "from": [
+     430,
+     300
+    ],
+    "to": [
+     600,
+     560
+    ],
+    "color": "#C8372D"
+   }
+  },
+  {
+   "name": "2 \u00b7 The culprit",
+   "headline_idea": "WHAT BROKE GOLD?",
+   "why": "It poses a mystery question with a clear suspect (the Fed's rising rates), and the conflict between two characters drives curiosity.",
+   "t": 1.5,
+   "scene": {
+    "id": "th2",
+    "environment": "paper-studio",
+    "mood": "neutral",
+    "camera": [
+     {
+      "t": 0,
+      "x": 640,
+      "y": 380,
+      "zoom": 1.25
+     }
+    ],
+    "characters": [
+     {
+      "id": "fed",
+      "design": "fed_official",
+      "scale": 1.2,
+      "path": [
+       {
+        "t": 0,
+        "x": 330
+       }
+      ],
+      "facing": 1,
+      "actions": [
+       {
+        "t": 0,
+        "do": "point"
+       }
+      ],
+      "expressions": [
+       {
+        "t": 0,
+        "is": "smug"
+       }
+      ]
+     },
+     {
+      "id": "june",
+      "design": "retail_saver_june",
+      "scale": 1.2,
+      "path": [
+       {
+        "t": 0,
+        "x": 960
+       }
+      ],
+      "facing": -1,
+      "actions": [
+       {
+        "t": 0,
+        "do": "fear"
+       }
+      ],
+      "expressions": [
+       {
+        "t": 0,
+        "is": "worried"
+       }
+      ]
+     }
+    ],
+    "graphics": []
+   },
+   "headline": {
+    "text": "What broke gold?",
+    "x": 330,
+    "y": 30,
+    "size": 96,
+    "maxWidth": 700
+   },
+   "badge": {
+    "text": "RATES \u2191",
+    "x": 1080,
+    "y": 40,
+    "color": "#C8372D"
+   }
+  },
+  {
+   "name": "3 \u00b7 History repeats?",
+   "headline_idea": "1980 AGAIN?",
+   "why": "The history angle (1980's $850 peak, then Volcker) is distinctive versus news channels, but it's less instantly clear.",
+   "t": 3.0,
+   "scene": {
+    "id": "th3",
+    "environment": "paper-studio",
+    "mood": "warm",
+    "camera": [
+     {
+      "t": 0,
+      "x": 640,
+      "y": 360,
+      "zoom": 1.05
+     }
+    ],
+    "characters": [
+     {
+      "id": "banker",
+      "design": "anon_banker",
+      "scale": 1.3,
+      "path": [
+       {
+        "t": 0,
+        "x": 1050
+       }
+      ],
+      "facing": -1,
+      "actions": [
+       {
+        "t": 0,
+        "do": "defeat"
+       }
+      ],
+      "expressions": [
+       {
+        "t": 0,
+        "is": "sad"
+       }
+      ]
+     }
+    ],
+    "graphics": [
+     {
+      "type": "headline",
+      "kicker": "HISTORY \u00b7 JAN 21, 1980",
+      "text": "Gold hits $850 an ounce",
+      "t": 0,
+      "until": 99
+     }
+    ]
+   },
+   "headline": {
+    "text": "1980 again?",
+    "color": "#C99A3B",
+    "x": 60,
+    "y": 440,
+    "size": 120,
+    "maxWidth": 700
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "_doc": "IMMUTABLE reference: the exact narrator used in EPISODES/TEST_000 (see PRODUCTION_LOG 2026-12-01). pb.ts voice-check refuses to proceed if CONFIG/voice.json drifts from this. Never edit to switch voices; a new narrator requires a new lock + explicit user approval.",
+  "source_episode": "TEST_000",
+  "provider": "elevenlabs",
+  "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+  "voice_name": "Christian - Warm Documentary Narrator",
+  "model_id": "eleven_v4",
+  "generations_per_segment": 1,
+  "language": "en-US",
+  "post_chain": "trim pauses > 0.9 s → 48 kHz stereo WAV → ducked mix → two-pass loudnorm -14 LUFS / -1.5 dBTP"
+}

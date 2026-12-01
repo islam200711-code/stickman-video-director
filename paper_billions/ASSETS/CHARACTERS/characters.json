@@ -1,5 +1,5 @@
 {
-  "_doc": "PAPER BILLIONS reusable character registry. Approved designs are locked: change a character only by adding a new version id. Read by engine/paper/Character.tsx.",
+  "_doc": "PAPER BILLIONS reusable character registry. Approved designs are locked: change a character only by adding a new version id. Read by engine/paper/Character.tsx. v1.1 (2026-12-01): detailed human heads (face shape, ears, nose, eyelids, irises, lips, age lines) on the unchanged articulated stickman body rig.",
   "characters": {
     "ceo_victor_hale": {
       "name": "Victor Hale (fictional)",
@@ -22,7 +22,13 @@
       "accessories": [
         "pocket-square"
       ],
-      "brows": "sharp"
+      "brows": "sharp",
+      "face": {
+        "shape": "square",
+        "nose": "straight",
+        "age": "mid",
+        "chin": 0.6
+      }
     },
     "senator_ruth_calder": {
       "name": "Sen. Ruth Calder (fictional)",
@@ -47,7 +53,12 @@
         "flag-pin",
         "pearls"
       ],
-      "brows": "soft"
+      "brows": "soft",
+      "face": {
+        "shape": "round",
+        "nose": "round",
+        "age": "old"
+      }
     },
     "anon_trader": {
       "name": "Trader (anonymous)",
@@ -70,7 +81,12 @@
       "accessories": [
         "lanyard"
       ],
-      "brows": "soft"
+      "brows": "soft",
+      "face": {
+        "shape": "oval",
+        "nose": "straight",
+        "age": "young"
+      }
     },
     "anon_banker": {
       "name": "Banker (anonymous)",
@@ -91,7 +107,12 @@
       "trousers": "#24211f",
       "shoes": "#1D1B19",
       "accessories": [],
-      "brows": "sharp"
+      "brows": "sharp",
+      "face": {
+        "shape": "round",
+        "nose": "hook",
+        "age": "old"
+      }
     },
     "citizen_worker": {
       "name": "Worker (anonymous)",
@@ -114,7 +135,71 @@
       "accessories": [
         "hardhat"
       ],
-      "brows": "soft"
+      "brows": "soft",
+      "face": {
+        "shape": "square",
+        "nose": "round",
+        "age": "mid"
+      }
+    },
+    "retail_saver_june": {
+      "name": "June (fictional retail investor)",
+      "role": "citizen",
+      "version": 1,
+      "added_for": "EPISODE_001",
+      "build": {
+        "height": 0.96,
+        "width": 1.06,
+        "head": 1.02
+      },
+      "hair": {
+        "style": "bob",
+        "color": "#8a6a4a"
+      },
+      "suit": "#2F7D4F",
+      "shirt": "#FBF7EE",
+      "tie": null,
+      "trousers": "#5B6670",
+      "shoes": "#5a4632",
+      "accessories": [
+        "glasses",
+        "pearls"
+      ],
+      "brows": "soft",
+      "face": {
+        "shape": "oval",
+        "nose": "round",
+        "age": "mid"
+      }
+    },
+    "fed_official": {
+      "name": "Fed official (anonymous, not a real person)",
+      "role": "central-banker",
+      "version": 1,
+      "added_for": "EPISODE_001",
+      "build": {
+        "height": 1.04,
+        "width": 1.0,
+        "head": 1.0
+      },
+      "hair": {
+        "style": "side-part",
+        "color": "#9a9488"
+      },
+      "suit": "#3C4A5C",
+      "shirt": "#FBF7EE",
+      "tie": "#3C5A80",
+      "trousers": "#2c3644",
+      "shoes": "#1D1B19",
+      "accessories": [
+        "glasses"
+      ],
+      "brows": "sharp",
+      "face": {
+        "shape": "long",
+        "nose": "straight",
+        "age": "old"
+      }
     }
   },
   "locked": true,

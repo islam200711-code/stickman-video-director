@@ -41,6 +41,7 @@ export const Chart: React.FC<{g: Extract<Graphic, {type: 'chart'}>; t: number}> 
     <path d={d} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - p} stroke={C.ink} strokeWidth={9} fill="none" strokeLinejoin="round" strokeLinecap="round" />
     <path d={d} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - p} stroke={color} strokeWidth={5} fill="none" strokeLinejoin="round" strokeLinecap="round" />
     {p > 0.01 && <circle cx={head[0]} cy={head[1]} r={7 * pulse} fill={color} stroke={C.ink} strokeWidth={2.5} />}
+    {(g.points ?? []).map((q) => {const pp = pts[q.i]; const on = p * (n - 1) >= q.i - 0.05; return on ? <g key={q.i}><circle cx={pp[0]} cy={pp[1]} r={6} fill={C.card} stroke={C.ink} strokeWidth={2.5} /><text x={pp[0]} y={pp[1] < g.y + g.h * 0.3 ? pp[1] + 26 : pp[1] - 14} textAnchor="middle" fontFamily={FONT.head} fontWeight={800} fontSize={Math.max(11, g.h * 0.05)} fill={C.ink} stroke={C.card} strokeWidth={4} paintOrder="stroke">{q.text}</text></g> : null;})}
     {g.label && <text x={g.x + 26} y={g.y + 22} fontFamily={FONT.head} fontWeight={800} fontSize={Math.max(11, g.h * 0.06)} fill={C.ink} letterSpacing={1}>{g.label}</text>}
     {g.count && <text x={g.x + g.w - 18} y={g.y + g.h * 0.36} textAnchor="end" fontFamily={FONT.head} fontWeight={900} fontSize={g.h * 0.2} fill={color} stroke={C.ink} strokeWidth={1.2}>{fmt(g.count.from + (g.count.to - g.count.from) * p, g.count)}</text>}
     {g.note && <text x={g.x + g.w - 16} y={g.y + g.h - 8} textAnchor="end" fontFamily={FONT.body} fontWeight={600} fontSize={Math.max(9, g.h * 0.045)} fill={C.inkSoft}>{g.note}</text>}
@@ -52,8 +53,8 @@ export const Figure: React.FC<{g: Extract<Graphic, {type: 'figure'}>; t: number}
   if (a <= 0) return null;
   const v = g.count ? fmt(g.count.from + (g.count.to - g.count.from) * prog(t, [g.t, g.t + (g.count.dur ?? 1.4)], 'power3.out'), g.count) : g.text;
   return (<g transform={`translate(${g.x},${g.y}) scale(${0.9 + 0.1 * a}) rotate(-3)`} opacity={a}>
-    <text textAnchor="middle" fontFamily={FONT.head} fontWeight={900} fontSize={92} fill={g.color ?? C.green} stroke={C.ink} strokeWidth={3.5} paintOrder="stroke" letterSpacing={-2}>{v}</text>
-    {g.sub && <text y={40} textAnchor="middle" fontFamily={FONT.head} fontWeight={800} fontSize={24} fill={C.ink} letterSpacing={3}>{g.sub}</text>}
+    <text textAnchor="middle" fontFamily={FONT.head} fontWeight={900} fontSize={g.size ?? 92} fill={g.color ?? C.green} stroke={C.ink} strokeWidth={3.5} paintOrder="stroke" letterSpacing={-2}>{v}</text>
+    {g.sub && <text y={(g.size ?? 92) * 0.43} textAnchor="middle" fontFamily={FONT.head} fontWeight={800} fontSize={Math.max(16, (g.size ?? 92) * 0.26)} fill={C.ink} letterSpacing={3}>{g.sub}</text>}
   </g>);
 };
 

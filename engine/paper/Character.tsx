@@ -14,6 +14,7 @@ type Design = {
   name: string; build: {height: number; width: number; head: number};
   hair: {style: string; color: string}; suit: string; shirt: string; tie: string | null; trousers: string; shoes: string;
   accessories: string[]; brows: string;
+  face?: {shape?: 'oval' | 'square' | 'round' | 'long'; nose?: 'straight' | 'round' | 'hook'; age?: 'young' | 'mid' | 'old'; chin?: number};
 };
 export const DESIGNS = (registry as unknown as {characters: Record<string, Design>}).characters;
 
@@ -154,14 +155,29 @@ function Face({d, st, hx, hy, rx, ry}: {d: Design; st: CharState; hx: number; hy
   else if (e === 'smile' || e === 'smug') mouth = <path d={`M${mx - 9},${my} Q${mx},${my + (e === 'smug' ? 4 : 8)} ${mx + 9},${my - (e === 'smug' ? 3 : 0)}`} stroke={INK} strokeWidth={3.2} fill="none" strokeLinecap="round" />;
   else if (e === 'angry') mouth = <path d={`M${mx - 9},${my + 4} Q${mx},${my - 4} ${mx + 9},${my + 4}`} stroke={INK} strokeWidth={3.6} fill="none" strokeLinecap="round" />;
   else if (e === 'sad' || e === 'worried') mouth = <path d={`M${mx - 8},${my + 5} Q${mx},${my - 2} ${mx + 8},${my + 5}`} stroke={INK} strokeWidth={3.2} fill="none" strokeLinecap="round" />;
-  else mouth = <path d={`M${mx - 7},${my + 1} L${mx + 7},${my}`} stroke={INK} strokeWidth={3.2} strokeLinecap="round" />;
+  else mouth = <g><path d={`M${mx - 8},${my + 1} Q${mx},${my - 2} ${mx + 8},${my}`} stroke={INK} strokeWidth={3} fill="none" strokeLinecap="round" /><path d={`M${mx - 4},${my + 5} Q${mx},${my + 7} ${mx + 4},${my + 5}`} stroke={INK} strokeWidth={1.4} fill="none" opacity={0.5} strokeLinecap="round" /></g>;
+  const f = d.face ?? {}, old = f.age === 'old';
+  const lid = e === 'angry' || e === 'focused' || e === 'smug' ? 3.5 : e === 'sad' ? 2.5 : 0;
   const eye = (cx: number) => (<g transform={`translate(${cx},${ey}) scale(1,${blink})`}>
-    <ellipse rx={6.5} ry={e === 'shock' ? 9 : 7.5} fill="#fff" stroke={INK} strokeWidth={2.2} />
-    <circle cx={look * 0.6} cy={1} r={e === 'shock' ? 2.6 : 3.4} fill={INK} /></g>);
+    <ellipse rx={7} ry={e === 'shock' ? 9 : 7.8} fill="#fff" stroke={INK} strokeWidth={1.8} />
+    <circle cx={look * 0.6} cy={1} r={e === 'shock' ? 3.2 : 4.4} fill="#5a4636" />
+    <circle cx={look * 0.6} cy={1} r={e === 'shock' ? 1.8 : 2.4} fill={INK} />
+    <circle cx={look * 0.6 + 1.4} cy={-0.6} r={1.1} fill="#fff" />
+    {lid > 0 && <path d={`M-7.5,${-7.8 + lid} Q0,${-9 + lid} 7.5,${-7.8 + lid} L7.5,-9 L-7.5,-9 Z`} fill={C.card} />}
+    <path d={`M-8,${-3 + (lid > 0 ? lid - 4 : -4)} Q0,${-12 + (lid > 0 ? lid : 0)} 8,${-4 + (lid > 0 ? lid - 4 : -3)}`} stroke={INK} strokeWidth={2.6} fill="none" strokeLinecap="round" />
+    {old && <path d="M-6,10 Q0,13 6,10" stroke={INK} strokeWidth={1.2} fill="none" opacity={0.55} />}
+  </g>);
   const brow = (cx: number, side: number) => <path d={`M${cx - 8},${ey - 13 + browUp + side * browAng * 6} L${cx + 8},${ey - 13 + browUp - side * browAng * 6}`} stroke={INK} strokeWidth={d.brows === 'sharp' ? 4.2 : 3.4} strokeLinecap="round" />;
   return (<g>
     {eye(ex - 12)}{eye(ex + 12)}{brow(ex - 12, -1)}{brow(ex + 12, 1)}
-    <path d={`M${hx + rx * 0.62},${hy + 2} q7,6 0,11`} stroke={INK} strokeWidth={2.4} fill="none" strokeLinecap="round" />
+    {/* nose (3/4 view, points toward facing side) */}
+    {f.nose === 'hook' ? <path d={`M${ex + 2},${ey + 4} q9,6 7,16 q-4,3 -9,0`} stroke={INK} strokeWidth={2.4} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      : f.nose === 'round' ? <path d={`M${ex + 1},${ey + 5} q4,9 1,13 q4,4 -6,3`} stroke={INK} strokeWidth={2.4} fill="none" strokeLinecap="round" />
+      : <path d={`M${ex + 2},${ey + 4} l6,13 l-7,2`} stroke={INK} strokeWidth={2.4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+    {/* cheeks + age lines */}
+    <ellipse cx={ex + 22} cy={ey + 20} rx={7} ry={4.5} fill={C.red} opacity={0.1} />
+    <ellipse cx={ex - 22} cy={ey + 20} rx={6} ry={4} fill={C.red} opacity={0.08} />
+    {old && <g stroke={INK} strokeWidth={1.4} fill="none" opacity={0.5} strokeLinecap="round"><path d={`M${ex - 14},${ey - 26} q14,-4 28,0`} /><path d={`M${ex - 10},${ey - 31} q10,-3 20,0`} /><path d={`M${ex + 15},${ey + 18} q-3,8 -1,14`} /><path d={`M${ex - 11},${ey + 18} q2,8 1,14`} /></g>}
     {mouth}
     {d.accessories.includes('glasses') && <g fill="none" stroke={INK} strokeWidth={2.6}><circle cx={ex - 12} cy={ey} r={10} /><circle cx={ex + 12} cy={ey} r={10} /><path d={`M${ex - 2},${ey} L${ex + 2},${ey}`} /></g>}
   </g>);
@@ -174,6 +190,7 @@ function Hair({d, hx, hy, rx, ry}: {d: Design; hx: number; hy: number; rx: numbe
     case 'bob': return <path d={`M${hx - rx - 7},${hy + ry * 0.55} C${hx - rx - 14},${hy - ry - 10} ${hx + rx + 12},${hy - ry - 18} ${hx + rx + 6},${hy - ry * 0.1} C${hx + rx * 0.2},${hy - ry * 0.55} ${hx - rx * 0.4},${hy - ry * 0.45} ${hx - rx + 3},${hy + ry * 0.55} Z`} fill={c} stroke={INK} strokeWidth={sw} strokeLinejoin="round" />;
     case 'short': return <path d={`M${hx - rx},${hy - 4} C${hx - rx},${hy - ry - 10} ${hx + rx},${hy - ry - 10} ${hx + rx + 1},${hy - ry * 0.3} L${hx + rx * 0.5},${hy - ry * 0.62} L${hx - rx * 0.6},${hy - ry * 0.55} Z`} fill={c} stroke={INK} strokeWidth={sw} strokeLinejoin="round" />;
     case 'bald-sides': return <g fill={c} stroke={INK} strokeWidth={sw}><path d={`M${hx - rx - 1},${hy + 4} q-2,-22 10,-30 l2,26 Z`} /><path d={`M${hx + rx + 1},${hy + 4} q2,-22 -10,-30 l-2,26 Z`} /></g>;
+    case 'side-part': return <path d={`M${hx - rx - 1},${hy + 2} C${hx - rx - 2},${hy - ry - 12} ${hx + rx * 0.4},${hy - ry - 14} ${hx + rx + 2},${hy - ry * 0.2} C${hx + rx * 0.5},${hy - ry * 0.75} ${hx - rx * 0.1},${hy - ry * 0.7} ${hx - rx * 0.35},${hy - ry * 0.95} C${hx - rx * 0.6},${hy - ry * 0.5} ${hx - rx + 2},${hy - ry * 0.2} ${hx - rx + 3},${hy + 4} Z`} fill={c} stroke={INK} strokeWidth={sw} strokeLinejoin="round" />;
     case 'curly': return <g fill={c} stroke={INK} strokeWidth={2.6}>{[-1, -0.5, 0, 0.5, 1].map((k, i) => <circle key={i} cx={hx + k * rx * 0.85} cy={hy - ry * 0.8 + Math.abs(k) * 10} r={13} />)}</g>;
     default: return null;
   }
@@ -224,7 +241,17 @@ export const Character: React.FC<{c: CharTrack; t: number; groundY: number}> = (
       <path d={`M${pt(R(-9, hip[1] - torso + 5))} L${pt(R(-3, hip[1] - torso + 44))} M${pt(R(9, hip[1] - torso + 5))} L${pt(R(3, hip[1] - torso + 44))}`} stroke={INK} strokeWidth={2} opacity={0.6} />
       <path d={`M${neck[0]},${neck[1] + 6} L${neck[0]},${neck[1] - 6}`} stroke={INK} strokeWidth={11} strokeLinecap="round" /><path d={`M${neck[0]},${neck[1] + 6} L${neck[0]},${neck[1] - 6}`} stroke={C.card} strokeWidth={6} strokeLinecap="round" />
       <g transform={`rotate(${((lean + pose.tilt) * 180) / Math.PI * 0.5},${hc[0]},${hc[1]})`}>
-        <ellipse cx={hc[0]} cy={hc[1]} rx={hrx} ry={hr} fill={C.card} stroke={INK} strokeWidth={3.8} />
+        {(() => {
+          const f = d.face ?? {}, x = hc[0], y = hc[1];
+          const k = {oval: [0.62, 1.0], square: [0.8, 0.98], round: [0.74, 0.92], long: [0.56, 1.08]}[f.shape ?? 'oval'];
+          const jw = hrx * (f.chin ?? k[0]), by = hr * k[1];
+          const headD = `M${x - hrx},${y} C${x - hrx},${y - hr * 1.38} ${x + hrx},${y - hr * 1.38} ${x + hrx},${y} C${x + hrx},${y + hr * 0.5} ${x + jw + 4},${y + by * 0.8} ${x + 6},${y + by} C${x - 4},${y + by + 2} ${x - jw - 6},${y + by * 0.78} ${x - hrx},${y} Z`;
+          return (<g>
+            <path d={`M${x - hrx + 2},${y - 2} q-12,4 -6,16 q4,7 9,3`} fill={C.card} stroke={INK} strokeWidth={3} />
+            <path d={headD} fill={C.card} stroke={INK} strokeWidth={3.8} strokeLinejoin="round" />
+            <path d={`M${x - hrx + 4},${y + 6} C${x - hrx + 8},${y + by * 0.6} ${x - jw},${y + by * 0.85} ${x},${y + by - 2}`} stroke={INK} strokeWidth={7} opacity={0.07} fill="none" />
+          </g>);
+        })()}
         <Hair d={d} hx={hc[0]} hy={hc[1]} rx={hrx} ry={hr} />
         <Face d={d} st={st} hx={hc[0]} hy={hc[1]} rx={hrx} ry={hr} />
         {d.accessories.includes('hardhat') && <path d={`M${hc[0] - hrx - 6},${hc[1] - hr * 0.35} Q${hc[0]},${hc[1] - hr * 1.6} ${hc[0] + hrx + 6},${hc[1] - hr * 0.35} Z`} fill={C.gold} stroke={INK} strokeWidth={3} />}

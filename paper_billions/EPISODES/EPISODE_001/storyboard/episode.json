@@ -1,0 +1,868 @@
+{
+ "id": "EPISODE_001",
+ "title": "Gold Lost a Third of Its Value. What Happened? (opening preview)",
+ "format": {
+  "fps": 24,
+  "width": 1280,
+  "height": 720
+ },
+ "_scope": "OPENING PREVIEW: script segments s01\u2013s06 of 49. Full narration is blocked by the ElevenLabs quota (needs 9,624 chars, had 8,936). See qc/QC_REPORT.md.",
+ "narration": [
+  {
+   "scene": "p1",
+   "file": "audio/vo/s01.mp3",
+   "start": 0.4,
+   "text": "Ten months ago, gold was the hottest trade on the planet. It hit a price no one had ever paid... five thousand, five hundred and eighty-nine dollars an ounce. Today, it's worth about a third less."
+  },
+  {
+   "scene": "p2",
+   "file": "audio/vo/s02.mp3",
+   "start": 14.6,
+   "text": "And here's the strange part. The things that are supposed to make gold go up... war, inflation, panic in the stock market... all happened this year. Gold went down anyway."
+  },
+  {
+   "scene": "p3",
+   "file": "audio/vo/s03.mp3",
+   "start": 27.2,
+   "text": "So what broke the world's oldest safe haven? To answer that, we have to go back to the year gold couldn't lose."
+  },
+  {
+   "scene": "p4",
+   "file": "audio/vo/s04.mp3",
+   "start": 35.7,
+   "text": "Gold has broken people's hearts before. And the last time it happened, the story looked a lot like this one."
+  },
+  {
+   "scene": "p5",
+   "file": "audio/vo/s05.mp3",
+   "start": 43.1,
+   "text": "In twenty twenty-five, gold rose roughly sixty-five percent. Its best year since nineteen seventy-nine. It set new record highs more than fifty times in a single year."
+  },
+  {
+   "scene": "p6",
+   "file": "audio/vo/s06.mp3",
+   "start": 55.8,
+   "text": "The reasons sounded rock solid. Central banks were buying. Investors expected interest rates to fall. And the world felt dangerous. When people are scared, they buy the one asset that has been money for five thousand years."
+  }
+ ],
+ "music": {
+  "file": "../../AUDIO/MUSIC/clock-bed-amin.wav",
+  "volume": 0.5,
+  "duckTo": 0.35
+ },
+ "sfx": [
+  {
+   "name": "vault-hum",
+   "start": 0,
+   "volume": 0.35
+  },
+  {
+   "name": "coins",
+   "start": 1.2,
+   "volume": 0.5
+  },
+  {
+   "name": "riser",
+   "start": 5.0,
+   "volume": 0.35
+  },
+  {
+   "name": "tick",
+   "start": 6.6,
+   "volume": 0.25
+  },
+  {
+   "name": "low-hit",
+   "start": 11.8,
+   "volume": 0.65
+  },
+  {
+   "name": "whoosh",
+   "start": 14.05,
+   "volume": 0.6
+  },
+  {
+   "name": "paper-slide",
+   "start": 14.2,
+   "volume": 0.55
+  },
+  {
+   "name": "tick",
+   "start": 19.7,
+   "volume": 0.3
+  },
+  {
+   "name": "tick",
+   "start": 20.5,
+   "volume": 0.3
+  },
+  {
+   "name": "tick",
+   "start": 21.3,
+   "volume": 0.3
+  },
+  {
+   "name": "low-hit",
+   "start": 24.3,
+   "volume": 0.6
+  },
+  {
+   "name": "paper-tear",
+   "start": 26.8,
+   "volume": 0.7
+  },
+  {
+   "name": "vault-hum",
+   "start": 27.0,
+   "volume": 0.3
+  },
+  {
+   "name": "riser",
+   "start": 31.6,
+   "volume": 0.35
+  },
+  {
+   "name": "paper-slide",
+   "start": 35.3,
+   "volume": 0.5
+  },
+  {
+   "name": "pen-scratch",
+   "start": 36.4,
+   "volume": 0.35
+  },
+  {
+   "name": "whoosh",
+   "start": 42.6,
+   "volume": 0.6
+  },
+  {
+   "name": "paper-slide",
+   "start": 42.7,
+   "volume": 0.55
+  },
+  {
+   "name": "coins",
+   "start": 45.0,
+   "volume": 0.45
+  },
+  {
+   "name": "tick",
+   "start": 51.4,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 52.2,
+   "volume": 0.25
+  },
+  {
+   "name": "paper-tear",
+   "start": 55.4,
+   "volume": 0.65
+  },
+  {
+   "name": "pen-scratch",
+   "start": 58.0,
+   "volume": 0.35
+  },
+  {
+   "name": "tick",
+   "start": 62.2,
+   "volume": 0.3
+  },
+  {
+   "name": "low-hit",
+   "start": 64.0,
+   "volume": 0.45
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Gold's record and its fall"
+  },
+  {
+   "t": 26.8,
+   "title": "The safe haven that broke"
+  },
+  {
+   "t": 42.7,
+   "title": "The year gold couldn't lose"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "p1",
+   "start": 0,
+   "environment": "gold-vault",
+   "mood": "warm",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 3.0,
+     "x": 700,
+     "y": 340,
+     "zoom": 1.06,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 13.5,
+     "x": 720,
+     "y": 330,
+     "zoom": 1.12,
+     "ease": "power2.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "june",
+     "design": "retail_saver_june",
+     "path": [
+      {
+       "t": 0.3,
+       "x": -150
+      },
+      {
+       "t": 3.0,
+       "x": 300,
+       "ease": "power1.inOut"
+      }
+     ],
+     "actions": [
+      {
+       "t": 3.2,
+       "do": "point"
+      },
+      {
+       "t": 6.6,
+       "do": "celebrate"
+      },
+      {
+       "t": 9.2,
+       "do": "idle"
+      },
+      {
+       "t": 11.7,
+       "do": "shock"
+      },
+      {
+       "t": 13.0,
+       "do": "defeat"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "smile"
+      },
+      {
+       "t": 6.6,
+       "is": "happy"
+      },
+      {
+       "t": 11.7,
+       "is": "shock"
+      },
+      {
+       "t": 13.0,
+       "is": "sad"
+      }
+     ],
+     "label": {
+      "text": "A GOLD BUYER",
+      "t": 1.0,
+      "until": 3.6
+     }
+    }
+   ],
+   "graphics": [
+    {
+     "type": "chart",
+     "layer": "main",
+     "x": 660,
+     "y": 90,
+     "w": 560,
+     "h": 340,
+     "color": "#C99A3B",
+     "data": [
+      4368,
+      5589,
+      3468,
+      3640
+     ],
+     "draw": [
+      3.4,
+      12.4
+     ],
+     "label": "GOLD \u00b7 US$ PER OUNCE \u00b7 KEY PRICES",
+     "note": "S1 S4 S12 S15 \u00b7 NOT TO TIME SCALE",
+     "points": [
+      {
+       "i": 0,
+       "text": "$4,368 END-2025"
+      },
+      {
+       "i": 1,
+       "text": "$5,589 JAN 28"
+      },
+      {
+       "i": 2,
+       "text": "<$3,500 NOV 25"
+      },
+      {
+       "i": 3,
+       "text": "\u2248$3,640"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "text": "\u221235%",
+     "sub": "FROM RECORD \u00b7 CALCULATED",
+     "x": 330,
+     "y": 210,
+     "t": 11.8,
+     "until": 14.0,
+     "color": "#C8372D",
+     "size": 78
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "start": 14.2,
+   "environment": "paper-studio",
+   "mood": "neutral",
+   "transitionIn": {
+    "type": "paper-slide",
+    "duration": 0.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 6.5,
+     "x": 640,
+     "y": 350,
+     "zoom": 1.04,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 12.5,
+     "x": 640,
+     "y": 380,
+     "zoom": 1.12,
+     "ease": "power2.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "trader",
+     "design": "anon_trader",
+     "path": [
+      {
+       "t": 0,
+       "x": 250
+      }
+     ],
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 4.7,
+       "do": "explain"
+      },
+      {
+       "t": 9.6,
+       "do": "shock"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "focused"
+      },
+      {
+       "t": 9.6,
+       "is": "shock"
+      }
+     ]
+    },
+    {
+     "id": "june",
+     "design": "retail_saver_june",
+     "path": [
+      {
+       "t": 0,
+       "x": 1040
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "think"
+      },
+      {
+       "t": 9.8,
+       "do": "fear"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "worried"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "figure",
+     "text": "WAR",
+     "sub": "SHOULD LIFT GOLD",
+     "x": 230,
+     "y": 170,
+     "t": 5.5,
+     "until": 12.4,
+     "color": "#1D1B19",
+     "size": 64
+    },
+    {
+     "type": "figure",
+     "text": "INFLATION",
+     "sub": "SHOULD LIFT GOLD",
+     "x": 640,
+     "y": 170,
+     "t": 6.3,
+     "until": 12.4,
+     "color": "#1D1B19",
+     "size": 64
+    },
+    {
+     "type": "figure",
+     "text": "PANIC",
+     "sub": "SHOULD LIFT GOLD",
+     "x": 1050,
+     "y": 170,
+     "t": 7.1,
+     "until": 12.4,
+     "color": "#1D1B19",
+     "size": 64
+    },
+    {
+     "type": "figure",
+     "text": "GOLD \u2193",
+     "sub": "IT FELL ANYWAY",
+     "x": 640,
+     "y": 430,
+     "t": 9.9,
+     "until": 12.6,
+     "color": "#C8372D",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "start": 26.8,
+   "environment": "gold-vault",
+   "mood": "crisis",
+   "transitionIn": {
+    "type": "paper-tear",
+    "duration": 0.7
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 330,
+     "zoom": 1.05
+    },
+    {
+     "t": 8.5,
+     "x": 640,
+     "y": 300,
+     "zoom": 1.55,
+     "ease": "power2.inOut"
+    }
+   ],
+   "characters": [],
+   "graphics": [
+    {
+     "type": "figure",
+     "text": "SAFE HAVEN?",
+     "sub": "",
+     "x": 640,
+     "y": 120,
+     "t": 0.8,
+     "until": 8.6,
+     "color": "#C8372D"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "start": 35.3,
+   "environment": "paper-studio",
+   "mood": "neutral",
+   "transitionIn": {
+    "type": "fold",
+    "duration": 0.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.12
+    },
+    {
+     "t": 7.4,
+     "x": 640,
+     "y": 370,
+     "zoom": 1.0,
+     "ease": "sine.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "banker",
+     "design": "anon_banker",
+     "path": [
+      {
+       "t": 0,
+       "x": 1130
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 2.4,
+       "do": "defeat"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "headline",
+     "kicker": "HISTORY \u00b7 JAN 21, 1980 \u00b7 S22",
+     "text": "Gold hits $850 an ounce",
+     "t": 0.9,
+     "until": 7.2
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "start": 42.7,
+   "environment": "trading-floor",
+   "mood": "warm",
+   "transitionIn": {
+    "type": "paper-slide",
+    "duration": 0.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 12.7,
+     "x": 700,
+     "y": 350,
+     "zoom": 1.14,
+     "ease": "sine.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "t1",
+     "design": "anon_trader",
+     "layer": "mid",
+     "scale": 0.62,
+     "path": [
+      {
+       "t": 0,
+       "x": 120
+      }
+     ],
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 2.1,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "design": "anon_banker",
+     "layer": "mid",
+     "scale": 0.62,
+     "path": [
+      {
+       "t": 0,
+       "x": 1180
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "talk"
+      },
+      {
+       "t": 2.4,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "june",
+     "design": "retail_saver_june",
+     "path": [
+      {
+       "t": 0.2,
+       "x": -140
+      },
+      {
+       "t": 2.6,
+       "x": 260,
+       "ease": "power1.inOut"
+      }
+     ],
+     "actions": [
+      {
+       "t": 2.8,
+       "do": "hold-doc"
+      },
+      {
+       "t": 8.6,
+       "do": "celebrate"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "happy"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "figure",
+     "text": "+65%",
+     "sub": "GOLD IN 2025 \u00b7 BEST SINCE 1979 \u00b7 S1 S2",
+     "x": 760,
+     "y": 320,
+     "t": 1.4,
+     "until": 7.6,
+     "color": "#2F7D4F",
+     "count": {
+      "from": 0,
+      "to": 65,
+      "prefix": "+",
+      "suffix": "%",
+      "dur": 2.2
+     }
+    },
+    {
+     "type": "figure",
+     "text": "53",
+     "sub": "RECORD HIGHS IN ONE YEAR \u00b7 S1",
+     "x": 760,
+     "y": 320,
+     "t": 7.9,
+     "until": 12.6,
+     "color": "#C99A3B",
+     "count": {
+      "from": 0,
+      "to": 53,
+      "dur": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "start": 55.4,
+   "environment": "world-map",
+   "mood": "neutral",
+   "transitionIn": {
+    "type": "paper-tear",
+    "duration": 0.7
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 7.0,
+     "x": 620,
+     "y": 340,
+     "zoom": 1.08,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 16.6,
+     "x": 640,
+     "y": 350,
+     "zoom": 1.12,
+     "ease": "sine.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "fed",
+     "design": "fed_official",
+     "layer": "fg",
+     "scale": 0.95,
+     "y": 770,
+     "path": [
+      {
+       "t": 0,
+       "x": 1150
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 4.9,
+       "do": "explain"
+      },
+      {
+       "t": 8.0,
+       "do": "think"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      }
+     ],
+     "label": {
+      "text": "THE FED",
+      "t": 4.9,
+      "until": 7.6
+     }
+    },
+    {
+     "id": "june",
+     "design": "retail_saver_june",
+     "layer": "fg",
+     "scale": 0.95,
+     "y": 770,
+     "path": [
+      {
+       "t": 0,
+       "x": 140
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 9.0,
+       "do": "fear"
+      },
+      {
+       "t": 11.6,
+       "do": "hold-doc"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      },
+      {
+       "t": 9.0,
+       "is": "worried"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "map",
+     "focus": [
+      0,
+      0
+     ],
+     "highlight": [
+      {
+       "id": "156",
+       "color": "#C99A3B",
+       "label": "CENTRAL BANK BUYING",
+       "at": 2.6
+      },
+      {
+       "id": "304",
+       "color": "#C8372D",
+       "label": "GREENLAND TARIFF THREATS",
+       "at": 7.6
+      },
+      {
+       "id": "862",
+       "color": "#C8372D",
+       "label": "VENEZUELA",
+       "at": 8.2
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "text": "RATES \u2193?",
+     "sub": "CUTS WERE EXPECTED",
+     "x": 640,
+     "y": 120,
+     "t": 4.8,
+     "until": 7.4,
+     "color": "#3C5A80"
+    }
+   ]
+  }
+ ],
+ "end": 72.0
+}

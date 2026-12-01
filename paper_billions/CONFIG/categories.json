@@ -1,0 +1,385 @@
+{
+ "_doc": "START menu categories. Edit here only; rendered by engine/scripts/pb.ts.",
+ "categories": [
+  {
+   "id": 1,
+   "code": "01",
+   "name": "MONEY & FINANCE",
+   "subtopics": [
+    "Stock markets",
+    "Market crashes",
+    "Financial bubbles",
+    "Investment strategies",
+    "Hedge funds",
+    "Private equity",
+    "Wall Street",
+    "Wealth creation",
+    "Financial crises",
+    "Major investment decisions"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 2,
+   "code": "02",
+   "name": "GLOBAL ECONOMY",
+   "subtopics": [
+    "Global economic developments",
+    "Inflation",
+    "Interest rates",
+    "Recessions",
+    "International trade",
+    "Tariffs",
+    "Supply chains",
+    "Currency wars",
+    "Government debt",
+    "Economic sanctions"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 3,
+   "code": "03",
+   "name": "POLITICS & POWER",
+   "subtopics": [
+    "US politics",
+    "Presidential decisions",
+    "Congress",
+    "Government controversies",
+    "Political influence",
+    "Political negotiations",
+    "Government spending",
+    "Lobbying",
+    "Political power struggles",
+    "Public policy consequences"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 4,
+   "code": "04",
+   "name": "WARS & INTERNATIONAL CONFLICTS",
+   "subtopics": [
+    "Current wars",
+    "Military conflicts",
+    "International tensions",
+    "Diplomatic crises",
+    "Defense spending",
+    "Arms industries",
+    "Military technology",
+    "Strategic waterways",
+    "Peace negotiations",
+    "Economic consequences of war"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 5,
+   "code": "05",
+   "name": "BILLIONAIRES & POWERFUL PEOPLE",
+   "subtopics": [
+    "Billionaire stories",
+    "Wealth empires",
+    "Business leaders",
+    "Powerful investors",
+    "Family business dynasties",
+    "Personal rivalries",
+    "Business decisions",
+    "Fortunes gained and lost",
+    "Influence and political connections"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 6,
+   "code": "06",
+   "name": "BUSINESS STORIES",
+   "subtopics": [
+    "Company success stories",
+    "Corporate failures",
+    "Business transformations",
+    "Startup stories",
+    "Major acquisitions",
+    "Bankruptcies",
+    "Business strategies",
+    "Company controversies",
+    "Unexpected competitors"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 7,
+   "code": "07",
+   "name": "CORPORATE WARS",
+   "subtopics": [
+    "Company rivalries",
+    "Corporate takeovers",
+    "Hostile acquisitions",
+    "Patent battles",
+    "Market dominance",
+    "Competitive strategies",
+    "Technology wars",
+    "Shareholder conflicts"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 8,
+   "code": "08",
+   "name": "SCANDALS, FRAUD & INVESTIGATIONS",
+   "subtopics": [
+    "Financial scandals",
+    "Corporate fraud",
+    "Accounting controversies",
+    "Ponzi schemes",
+    "Insider trading cases",
+    "Regulatory investigations",
+    "Corporate misconduct",
+    "Major financial investigations"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 9,
+   "code": "09",
+   "name": "TECHNOLOGY & ARTIFICIAL INTELLIGENCE",
+   "subtopics": [
+    "AI competition",
+    "AI companies",
+    "Semiconductor wars",
+    "Nvidia",
+    "OpenAI",
+    "Google",
+    "Microsoft",
+    "Apple",
+    "Robotics",
+    "Technology monopolies",
+    "Future technology"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 10,
+   "code": "10",
+   "name": "GEOPOLITICS & GLOBAL RIVALRIES",
+   "subtopics": [
+    "US versus China",
+    "Russia and the West",
+    "Middle East geopolitics",
+    "International alliances",
+    "Global influence",
+    "Strategic resources",
+    "Sanctions",
+    "Trade restrictions",
+    "Diplomatic competition",
+    "Global power shifts"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 11,
+   "code": "11",
+   "name": "ENERGY, OIL & NATURAL RESOURCES",
+   "subtopics": [
+    "Oil markets",
+    "OPEC+",
+    "Energy crises",
+    "Natural gas",
+    "Renewable energy",
+    "Nuclear energy",
+    "Critical minerals",
+    "Lithium",
+    "Rare earth elements",
+    "Energy geopolitics"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 12,
+   "code": "12",
+   "name": "BANKING, CRYPTO & DIGITAL MONEY",
+   "subtopics": [
+    "Banking crises",
+    "Central banks",
+    "Cryptocurrency",
+    "Bitcoin",
+    "Stablecoins",
+    "Digital currencies",
+    "Payment systems",
+    "Financial technology",
+    "Banking scandals",
+    "Monetary policy"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 13,
+   "code": "13",
+   "name": "CRIME & CORPORATE INVESTIGATIONS",
+   "subtopics": [
+    "Major financial crimes",
+    "Corporate investigations",
+    "Fraud networks",
+    "Money laundering cases",
+    "Business-related criminal cases",
+    "Cybercrime",
+    "Corporate espionage",
+    "Historical investigations"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 14,
+   "code": "14",
+   "name": "MEGA PROJECTS & INFRASTRUCTURE",
+   "subtopics": [
+    "Mega construction projects",
+    "Smart cities",
+    "Major infrastructure",
+    "Global transportation",
+    "Airports",
+    "Ports",
+    "Railways",
+    "Energy infrastructure",
+    "Engineering failures",
+    "Project cost overruns"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 15,
+   "code": "15",
+   "name": "BREAKING NEWS & TRENDING STORIES",
+   "subtopics": [
+    "Current breaking news",
+    "Major public controversies",
+    "Unexpected political developments",
+    "Major corporate announcements",
+    "Global economic developments",
+    "Important international events",
+    "Viral business stories",
+    "Emerging public-interest topics"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 16,
+   "code": "16",
+   "name": "HIDDEN HISTORY & UNTOLD STORIES",
+   "subtopics": [
+    "Forgotten financial crises",
+    "Historical corporate failures",
+    "Secret business histories",
+    "Historical political conflicts",
+    "Untold economic stories",
+    "Famous business rivalries",
+    "Historical financial fraud",
+    "Events that changed global power"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 17,
+   "code": "17",
+   "name": "SCIENCE, INNOVATION & FUTURE",
+   "subtopics": [
+    "Scientific breakthroughs",
+    "Space industry",
+    "Biotechnology",
+    "Future energy",
+    "Medical innovation",
+    "Advanced manufacturing",
+    "Strategic technologies",
+    "Scientific competition"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 18,
+   "code": "18",
+   "name": "COMPANIES, BRANDS & CONSUMER EMPIRES",
+   "subtopics": [
+    "Coca-Cola",
+    "Apple",
+    "Amazon",
+    "Tesla",
+    "McDonald's",
+    "Disney",
+    "Walmart",
+    "Nike",
+    "Luxury brands",
+    "Global consumer businesses",
+    "Brand failures and transformations"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 19,
+   "code": "19",
+   "name": "GLOBAL TRADE & SUPPLY CHAINS",
+   "subtopics": [
+    "Shipping",
+    "Global logistics",
+    "Trade routes",
+    "Strategic ports",
+    "Supply chain disruptions",
+    "Manufacturing competition",
+    "Import and export restrictions",
+    "Global industrial dependencies"
+   ],
+   "recency": "mixed",
+   "mode": "research"
+  },
+  {
+   "id": 20,
+   "code": "20",
+   "name": "MIXED TRENDING TOPICS",
+   "subtopics": [
+    "Research across every category",
+    "Identify the strongest current stories",
+    "Find unexpected connections between money, power, politics, technology and business",
+    "Present the 10 highest-potential topics regardless of category"
+   ],
+   "recency": "news",
+   "mode": "research"
+  },
+  {
+   "id": 21,
+   "code": "21",
+   "name": "CUSTOM TOPIC",
+   "subtopics": [
+    "Enter a specific topic or company"
+   ],
+   "recency": "mixed",
+   "mode": "custom"
+  },
+  {
+   "id": 22,
+   "code": "22",
+   "name": "EDITOR'S CHOICE",
+   "subtopics": [
+    "Research all categories and independently identify the 10 most compelling documentary opportunities"
+   ],
+   "recency": "news",
+   "mode": "research"
+  }
+ ]
+}

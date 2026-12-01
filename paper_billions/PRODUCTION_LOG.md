@@ -14,3 +14,13 @@ Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual
 - 2026-12-01 · CHAR-v2 · (manual) Phases 3–6: Ruth/Li/Alex drafts, performance controller, A–J animation test (30 s, 24 fps) rendered; awaiting approval
 - 2026-12-01 · STYLE · (manual) Visual identity v1 APPROVED by user from TEST_000; locked as channel style
 - 2026-12-01 · RESEARCH · (manual) Stage 1 trend discovery: 10 ranked topics → RESEARCH/TREND_DATABASE/2026-12-01.md; awaiting topic approval
+- 2026-12-01T10:17:10.319Z · EPISODE_001 · topic selected: "Gold Just Had Its Worst Year in Decades. What Happened?" (01 MONEY & FINANCE); voice locked: Christian - Warm Documentary Narrator (KMLpM4tgKxYUlv81Ue0p, eleven_v4)
+- 2026-12-01T10:18:04.559Z · EPISODE_001 · stage → script
+- 2026-12-01T10:19:41.262Z · EPISODE_001 · stage → voice
+- 2026-12-01T10:19:42.414Z · EPISODE_001 · STOP quota: needs 9624 chars, 8936 remaining
+- 2026-12-01T10:23:13.512Z · EPISODE_001 · stage → storyboard
+- 2026-12-01T10:23:17.267Z · EPISODE_001 · build ok: 6 scenes, 72s, 33 captions, 25 sfx
+- 2026-12-01T10:23:34.785Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 sfx
+- 2026-12-01T10:24:46.887Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 sfx
+- 2026-12-01T10:25:15.426Z · EPISODE_001 · stage → render
+- 2026-12-01T10:25:17.499Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 sfx

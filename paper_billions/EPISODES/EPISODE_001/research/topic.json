@@ -1,0 +1,53 @@
+{
+ "episode": "EPISODE_001",
+ "category": "01 MONEY & FINANCE",
+ "researched_at": "2026-12-01",
+ "selected_at": "2026-12-01T10:17:10.317Z",
+ "topic": {
+  "rank": 3,
+  "title": "Gold Just Had Its Worst Year in Decades. What Happened?",
+  "subject": "The 2026 gold crash: from a $5,589 record to a 14-month low",
+  "summary": "Gold hit a record $5,589 an ounce on Jan 28, then fell about a third. It dropped below $3,500 on Nov 25 and posted its biggest November decline since 2016. The drivers were rate-hike bets, a strong dollar and forced selling during the AI rout.",
+  "why_now": "November's losses ended just days ago, and the Dec 9 Fed decision is the next catalyst.",
+  "conflict": "The 'safe haven' vs the Federal Reserve. What happens to savers who bought at the top?",
+  "revelation": "Higher interest rates make gold, which pays nothing, more expensive to hold. The 'crisis hedge' fell during a crisis.",
+  "public_interest": "High. Gold is a mass-market retail asset, and buying peaked in 2026.",
+  "visuals": [
+   "gold bars sliding down a staircase chart",
+   "dollar vs gold tug-of-war",
+   "Fed dial",
+   "vault scene"
+  ],
+  "source_reliability": "High (CNBC and Bloomberg). The exact prices differ slightly by source and time; use dated closes.",
+  "duration": "12\u201314 min",
+  "score": 84,
+  "score_breakdown": {
+   "relevance": 18,
+   "interest": 17,
+   "story": 16,
+   "impact": 13,
+   "visual": 13,
+   "competition": 7
+  },
+  "sources": [
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/25/gold-metals-federal-reserve-inflation.html",
+    "published": "2026-11-25"
+   },
+   {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+    "published": "2026-11-29"
+   },
+   {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html",
+    "published": "2026-11-19"
+   }
+  ]
+ },
+ "candidates_file": "WORKFLOW/candidates/20261201-1030-cat01.json",
+ "working_title": "Gold Lost a Third of Its Value. What Happened?",
+ "title_change_reason": "Candidate title 'Worst Year in Decades' is not supported by sources (YTD \u2248 -17%; 'worst' unverified). Verified: ~35% below Jan record; biggest November decline since 2016."
+}

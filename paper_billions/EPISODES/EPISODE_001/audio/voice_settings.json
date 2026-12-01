@@ -1,0 +1,25 @@
+{
+ "_doc": "IMMUTABLE reference: the exact narrator used in EPISODES/TEST_000 (see PRODUCTION_LOG 2026-12-01). pb.ts voice-check refuses to proceed if CONFIG/voice.json drifts from this. Never edit to switch voices; a new narrator requires a new lock + explicit user approval.",
+ "source_episode": "TEST_000",
+ "provider": "elevenlabs",
+ "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+ "voice_name": "Christian - Warm Documentary Narrator",
+ "model_id": "eleven_v4",
+ "generations_per_segment": 1,
+ "language": "en-US",
+ "post_chain": "trim pauses > 0.9 s → 48 kHz stereo WAV → ducked mix → two-pass loudnorm -14 LUFS / -1.5 dBTP",
+ "locked_from": "CONFIG/voice.lock.json",
+ "pronunciation_dictionary": {
+  "Nvidia": "en-VID-ee-uh",
+  "Huawei": "WAH-way",
+  "Xi Jinping": "shee jin-ping",
+  "TSMC": "T-S-M-C"
+ },
+ "delivery_rules": [
+  "One audio file per scene segment: EPISODES/<EP>/audio/vo/s<N>.mp3 (never regenerate an approved file; re-generate only failed/changed segments).",
+  "Use '...' and [pause] tags for pauses before revelations; keep tags sparse.",
+  "Write numbers the way they should be spoken when ambiguity exists: '$1.2B' -> 'one point two billion dollars'; years as words only if mispronounced.",
+  "Acronyms: spell out on first use if the voice reads them as words (e.g. 'S-E-C' vs 'SEC').",
+  "Character dialogue voices only when real dialogue improves the story; never clone a real person's voice."
+ ]
+}

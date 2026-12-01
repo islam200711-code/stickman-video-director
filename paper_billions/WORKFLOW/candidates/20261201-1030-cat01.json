@@ -1,0 +1,421 @@
+{
+ "researched_at": "2026-12-01",
+ "category": "01 MONEY & FINANCE",
+ "method": "WebSearch (extended + domain-filtered verification: CNBC, Bloomberg, Axios, NBC, CBS). Reuters/AP/WSJ/FT/BBC not filterable by the tool; their reports appear via citing outlets. No search-volume figures used.",
+ "candidates": [
+  {
+   "rank": 1,
+   "title": "The Week Wall Street Panicked About AI",
+   "subject": "The November 2026 AI stock rout: Nvidia, the Nasdaq and the S&P 500 correction",
+   "summary": "In the week ending Nov 20 the Nasdaq fell about 10%, its worst week since March 2020, and Nvidia lost 23%. The CEO's departure, a reported SEC probe into Nvidia's accounting and doubts about AI spending all landed in the same week. Huang's reinstatement then triggered a record-sized rally.",
+   "why_now": "It's the biggest market shock of 2026, two to three weeks old. Its aftershocks (Huang's Dec 3 Senate hearing and the Dec 9 Fed decision) are still unfolding.",
+   "conflict": "AI bulls vs sceptics, and Nvidia vs its regulators. Did markets price in an AI future that's not arriving?",
+   "revelation": "Nvidia was down 47.5% for the year by Nov 20, according to Axios. Then the Nasdaq jumped 6.5% in a single day when Huang returned.",
+   "public_interest": "Very high. It touches nearly every US retirement account through index funds.",
+   "visuals": [
+    "stock-ticker wall collapsing",
+    "Nvidia chip cracking into pieces",
+    "week-by-week timeline",
+    "headline drop for the SEC probe report",
+    "rally rebound chart"
+   ],
+   "source_reliability": "High. CNBC, Axios and Bloomberg agree on the index moves. The SEC probe comes from a Reuters report, cited by CNBC, so it must be presented as REPORTED, not confirmed.",
+   "duration": "15\u201318 min",
+   "score": 94,
+   "score_breakdown": {
+    "relevance": 20,
+    "interest": 20,
+    "story": 19,
+    "impact": 15,
+    "visual": 14,
+    "competition": 6
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
+     "published": "2026-11-20"
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/11/20/anthropic-ipo-nvidia-ai-tech-selloff",
+     "published": "2026-11-20"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html",
+     "published": "2026-11-22"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-19/stock-market-today-dow-s-p-live-updates",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "title": "He Bet $45 Billion on AI and Nearly Lost It All",
+   "subject": "Leopold Aschenbrenner's hedge fund Situational Awareness: leverage, collapse and survival",
+   "summary": "A young AI-focused fund grew to about $45 billion in assets, then had to sell all its leveraged positions to Citadel at a discount in July. The SEC subpoenaed banks. A new WSJ-reported letter shows a 65% loss in Q3, yet the fund is still up 88.5% for the year.",
+   "why_now": "New development on Nov 26 (the Q3 letter), coming after the November AI rout. It's a cautionary tale about leverage while the market is in correction.",
+   "conflict": "A star AI believer vs leverage and his lenders. Who was exposed: the banks, Citadel or the investors?",
+   "revelation": "The fund can be down 65% in one quarter and still up 88.5% for the year: a lesson in how leverage works.",
+   "public_interest": "High. It's a character-driven story about AI and money.",
+   "visuals": [
+    "leverage stack tower toppling",
+    "Citadel buyout scene",
+    "asset gauge from $45B to $10B",
+    "SEC subpoena letters"
+   ],
+   "source_reliability": "High for the timeline (CNBC and Bloomberg). The fund's figures come from a WSJ-viewed letter, so they must be attributed. Asset estimates differ between reports ($45B peak; $10B vs $20B after).",
+   "duration": "14\u201316 min",
+   "score": 87,
+   "score_breakdown": {
+    "relevance": 16,
+    "interest": 17,
+    "story": 20,
+    "impact": 12,
+    "visual": 14,
+    "competition": 8
+   },
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-26/situational-awareness-ai-65-hedge-fund-third-quarter-wsj-says",
+     "published": "2026-11-26"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/31/leopold-aschenbrenner-situational-awareness-fund-fire-sale.html",
+     "published": "2026-07-31"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/08/25/sec-situational-awareness-hedge-fund-subpoenas.html",
+     "published": "2026-08-25"
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "title": "Gold Just Had Its Worst Year in Decades. What Happened?",
+   "subject": "The 2026 gold crash: from a $5,589 record to a 14-month low",
+   "summary": "Gold hit a record $5,589 an ounce on Jan 28, then fell about a third. It dropped below $3,500 on Nov 25 and posted its biggest November decline since 2016. The drivers were rate-hike bets, a strong dollar and forced selling during the AI rout.",
+   "why_now": "November's losses ended just days ago, and the Dec 9 Fed decision is the next catalyst.",
+   "conflict": "The 'safe haven' vs the Federal Reserve. What happens to savers who bought at the top?",
+   "revelation": "Higher interest rates make gold, which pays nothing, more expensive to hold. The 'crisis hedge' fell during a crisis.",
+   "public_interest": "High. Gold is a mass-market retail asset, and buying peaked in 2026.",
+   "visuals": [
+    "gold bars sliding down a staircase chart",
+    "dollar vs gold tug-of-war",
+    "Fed dial",
+    "vault scene"
+   ],
+   "source_reliability": "High (CNBC and Bloomberg). The exact prices differ slightly by source and time; use dated closes.",
+   "duration": "12\u201314 min",
+   "score": 84,
+   "score_breakdown": {
+    "relevance": 18,
+    "interest": 17,
+    "story": 16,
+    "impact": 13,
+    "visual": 13,
+    "competition": 7
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/gold-metals-federal-reserve-inflation.html",
+     "published": "2026-11-25"
+    },
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+     "published": "2026-11-29"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/gold-prices-fall-fed-rates-dollar.html",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "title": "Why Investors Can't Get Their Money Out of Private Credit",
+   "subject": "Private credit redemption caps: Blue Owl and the 5% gate",
+   "summary": "Wall Street sold private credit funds to ordinary investors as steady income. In 2026, withdrawal requests surged (39% of shares at one Blue Owl tech fund in Q3), and managers capped payouts at 5% a quarter. AI fears hit the software companies these funds lend to.",
+   "why_now": "Caps were reimposed in October, and redemption pressure continued into November. Defaults are rising.",
+   "conflict": "Fund managers vs their own investors. Liquidity promises vs reality.",
+   "revelation": "Investors in one fund asked for about eight times what the fund would let them withdraw.",
+   "public_interest": "Medium-high. It's a growing retail product, but under-covered on YouTube.",
+   "visuals": [
+    "exit doors with a 5% turnstile",
+    "money-flow diagram from investor to fund to software company",
+    "queue of paper investors"
+   ],
+   "source_reliability": "High for Blue Owl (Bloomberg and CNBC, citing filings). Industry-wide figures come from trackers, so verify them against SEC filings.",
+   "duration": "13\u201315 min",
+   "score": 82,
+   "score_breakdown": {
+    "relevance": 15,
+    "interest": 14,
+    "story": 17,
+    "impact": 14,
+    "visual": 13,
+    "competition": 9
+   },
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-10-02/blue-owl-again-caps-two-bdcs-after-39-17-withdrawal-requests",
+     "published": "2026-10-02"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/02/blue-owl-private-credit-funds-redemptions-requests.html",
+     "published": "2026-04-02"
+    },
+    {
+     "outlet": "Axios",
+     "url": "https://www.axios.com/2026/02/24/ai-blue-owl-private-credit",
+     "published": "2026-02-24"
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "title": "SpaceX Was Worth $2 Trillion. Then Reality Hit",
+   "subject": "SpaceX's IPO round trip: record listing, peak, slide and the Dec 8 lockup",
+   "summary": "SpaceX priced at $135 in June and briefly topped a $2 trillion valuation. It then fell below its IPO price, and in late November it traded near $134. The last IPO lockup tranche ends on Dec 8, and Musk pledged shares to children's 'Trump Accounts'.",
+   "why_now": "The Dec 8 lockup expiry and the Nov 25 share pledge.",
+   "conflict": "Retail euphoria vs gravity. Insiders free to sell vs new buyers.",
+   "revelation": "Five months after the biggest debut of the year, the stock is roughly where it started.",
+   "public_interest": "Very high. SpaceX and Musk are a top retail interest.",
+   "visuals": [
+    "rocket-shaped price chart launching and falling",
+    "lockup padlock opening",
+    "share certificates"
+   ],
+   "source_reliability": "Medium-high. CNBC and Quartz cover the price path. The size of the December tranche comes from a single secondary source; the peak value varies by source.",
+   "duration": "12\u201315 min",
+   "score": 80,
+   "score_breakdown": {
+    "relevance": 17,
+    "interest": 19,
+    "story": 15,
+    "impact": 11,
+    "visual": 15,
+    "competition": 3
+   },
+   "sources": [
+    {
+     "outlet": "Quartz",
+     "url": "https://qz.com/spcx-stock-debut-price-swings-lockup",
+     "published": "2026-11-28"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
+     "published": "2026-11-25"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/08/06/spacex-faces-test-as-shares-unlock-allowing-early-investors-cash-out.html",
+     "published": "2026-08-06"
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "title": "5% Is Back: The Bond Market Is Sending a Warning",
+   "subject": "US 10-year Treasury yield above 5% and what it means for borrowers",
+   "summary": "In mid-November the 10-year Treasury yield rose above 5% (a high of 5.17%) as inflation re-accelerated and the Fed signalled hikes. That pushes up mortgages, corporate borrowing and government interest costs. By month-end it had eased to about 4.93%.",
+   "why_now": "The Dec 4 jobs report and the Dec 9 Fed decision.",
+   "conflict": "Bond traders vs Washington's debt. Who pays the higher rates?",
+   "revelation": "Rates are rising again in 2026, after markets had spent years expecting cuts.",
+   "public_interest": "High (mortgages), but the topic is abstract.",
+   "visuals": [
+    "yield seesaw",
+    "mortgage calculator count-up",
+    "debt clock"
+   ],
+   "source_reliability": "High (CNBC daily Treasury reports). Use dated yields only.",
+   "duration": "12 min",
+   "score": 76,
+   "score_breakdown": {
+    "relevance": 17,
+    "interest": 15,
+    "story": 13,
+    "impact": 14,
+    "visual": 11,
+    "competition": 6
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html",
+     "published": "2026-11-30"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/amp/2026/11/16/treasury-yields-bonds-inflation.html",
+     "published": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "title": "The $81 Billion IPO That Broke Every Record",
+   "subject": "The AI IPO wave: Anthropic's record listing amid a market correction",
+   "summary": "Anthropic raised a record of about $81 billion (other reports say $93.5B) at $83 a share on Nov 19. It opened at $111.50 with a market value of about $1.8T at the first close, then sank in the tech rout.",
+   "why_now": "The Nov 19 debut. It's the largest IPO on record.",
+   "conflict": "Investor appetite vs bubble fears.",
+   "revelation": "A record IPO that coincided with tech's worst week since 2020.",
+   "public_interest": "High.",
+   "visuals": [
+    "bell-ringing scene",
+    "IPO order book filling",
+    "valuation towers"
+   ],
+   "source_reliability": "High (CNBC and NBC). WARNING: conflict of interest, because the research assistant is made by Anthropic. Needs human editorial review, or should be framed as an AI-IPO-wave story.",
+   "duration": "12\u201314 min",
+   "score": 76,
+   "score_breakdown": {
+    "relevance": 16,
+    "interest": 17,
+    "story": 13,
+    "impact": 12,
+    "visual": 12,
+    "competition": 6
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+     "published": "2026-11-19"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html",
+     "published": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "title": "How Hedge Funds Ran for Cover",
+   "subject": "Hedge-fund de-risking: worst week since April 2025 and the rotation into defensive stocks",
+   "summary": "Global hedge funds lost more than 3% in the week to Nov 20 (JPMorgan data). Long/short exposure fell to its lowest level since before COVID (Goldman), and money rotated into consumer staples and healthcare.",
+   "why_now": "The positioning data from late November is fresh, and the rotation is ongoing.",
+   "conflict": "Smart money vs momentum. Who was caught leveraged?",
+   "revelation": "The pros cut their stock bets to pre-COVID lows right before a 6.5% one-day rally.",
+   "public_interest": "Medium.",
+   "visuals": [
+    "paper traders flee to a 'staples' bunker",
+    "exposure gauge",
+    "sector rotation arrows"
+   ],
+   "source_reliability": "Medium-high. The figures are Reuters-syndicated reports of JPMorgan and Goldman notes (US News).",
+   "duration": "12 min",
+   "score": 70,
+   "score_breakdown": {
+    "relevance": 16,
+    "interest": 12,
+    "story": 13,
+    "impact": 11,
+    "visual": 11,
+    "competition": 7
+   },
+   "sources": [
+    {
+     "outlet": "US News (Reuters)",
+     "url": "https://money.usnews.com/investing/news/articles/2026-11-23/hedge-funds-post-worst-week-since-april-2025-sparks-defensive-shift",
+     "published": "2026-11-23"
+    },
+    {
+     "outlet": "Hedgeweek",
+     "url": "https://hedgeweek.com/news/hedge-funds-suffer-worst-weekly-losses-since-april-2025-amid-ai-selloff",
+     "published": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "title": "Every American Kid Gets SpaceX Stock? The Trump Accounts Explained",
+   "subject": "Trump Accounts (government-seeded children's investment accounts) and the Musk/SpaceX share pledge",
+   "summary": "SpaceX and Musk pledged two shares to every active US Trump Account plus one a year, per CNBC and Quartz. The pledge plugs a corporate giveaway into a new federal child-investment program.",
+   "why_now": "The pledge was announced Nov 25.",
+   "conflict": "Public program vs private billionaire influence. Who benefits?",
+   "revelation": "A private company is pledging stock to millions of children through a government program.",
+   "public_interest": "High, especially among parents.",
+   "visuals": [
+    "piggy-bank account",
+    "share certificates raining",
+    "family scene"
+   ],
+   "source_reliability": "Medium-high: CNBC and Quartz. The program's rules need primary sources (Treasury/IRS).",
+   "duration": "10\u201312 min",
+   "score": 69,
+   "score_breakdown": {
+    "relevance": 17,
+    "interest": 16,
+    "story": 12,
+    "impact": 10,
+    "visual": 11,
+    "competition": 3
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
+     "published": "2026-11-25"
+    },
+    {
+     "outlet": "Quartz",
+     "url": "https://qz.com/spacex-musk-stock-trump-accounts-children-112726",
+     "published": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "title": "Berkshire Without Buffett: What Greg Abel Is Changing",
+   "subject": "Berkshire Hathaway's first year under CEO Greg Abel: portfolio overhaul, buybacks, cash pile",
+   "summary": "Greg Abel cut 16 stocks in Q1, added Alphabet, ran $9.6B of buybacks in Q3 and spent about $2.4B on four new positions. Cash fell to about $352B.",
+   "why_now": "Q3 13F coverage (mid\u2013late November) and the end of the first year since the handover.",
+   "conflict": "Buffett's legacy vs a new strategy.",
+   "revelation": "Berkshire is buying back stock and adding tech positions, departing from long-held Buffett habits.",
+   "public_interest": "Medium-high (Buffett fans).",
+   "visuals": [
+    "Omaha HQ set",
+    "portfolio pie chart reshuffle",
+    "cash mountain"
+   ],
+   "source_reliability": "Medium. Mostly Motley Fool analysis of SEC 13F filings, so verify against EDGAR 13F and 10-Q.",
+   "duration": "12 min",
+   "score": 63,
+   "score_breakdown": {
+    "relevance": 12,
+    "interest": 13,
+    "story": 12,
+    "impact": 10,
+    "visual": 10,
+    "competition": 6
+   },
+   "sources": [
+    {
+     "outlet": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/11/16/warren-buffett-successor-greg-abel-overhaul-berkshire-portfolio-3rd-straight-quarter-reduce-6-stocks-buy-hot-tech-ipo/",
+     "published": "2026-11-16"
+    },
+    {
+     "outlet": "Beinsure",
+     "url": "https://beinsure.com/news/berkshire-hathaway-buys-2-4-bn-in-4-stocks-as-greg-abel-shifts-strategy/",
+     "published": "2026-11-28"
+    }
+   ]
+  }
+ ]
+}

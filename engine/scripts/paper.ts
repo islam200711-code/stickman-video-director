@@ -53,6 +53,8 @@ function chunk(words: Word[]): Caption[] {
   const flush = () => {if (cur.length) caps.push({start: cur[0].s, end: cur.at(-1)!.e, words: cur}); cur = [];};
   for (const w of words) {cur.push(w); if (cur.length >= 7 || /[.,;:!?]$|\.\.\.$/.test(w.w) && cur.length >= 3) flush();}
   flush();
+  // never leave a 1–2 word orphan: merge it into the previous caption of the same segment
+  for (let i = caps.length - 1; i > 0; i--) if (caps[i].words.length <= 2 && caps[i].start - caps[i - 1].end < 0.3) {caps[i - 1].words.push(...caps[i].words); caps[i - 1].end = caps[i].end; caps.splice(i, 1);}
   return caps;
 }
 
