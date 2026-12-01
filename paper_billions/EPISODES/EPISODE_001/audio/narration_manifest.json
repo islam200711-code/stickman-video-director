@@ -10,7 +10,7 @@
   ],
   "file": "audio/vo/s01.mp3",
   "chars": 196,
-  "generated": false
+  "generated": true
  },
  {
   "id": "s02",
@@ -18,12 +18,13 @@
   "section": "1 HOOK",
   "text": "And here's the strange part. The things that are supposed to make gold go up... war, inflation, panic in the stock market... all happened this year. Gold went down anyway.",
   "refs": [
+   "S24",
    "S12",
-   "S14"
+   "S25"
   ],
   "file": "audio/vo/s02.mp3",
   "chars": 171,
-  "generated": false
+  "generated": true
  },
  {
   "id": "s03",
@@ -33,7 +34,7 @@
   "refs": [],
   "file": "audio/vo/s03.mp3",
   "chars": 111,
-  "generated": false
+  "generated": true
  },
  {
   "section": "1 HOOK",
@@ -43,7 +44,7 @@
   "scene": "s04",
   "file": "audio/vo/s04.mp3",
   "chars": 108,
-  "generated": false
+  "generated": true
  },
  {
   "id": "s05",
@@ -57,7 +58,7 @@
   ],
   "file": "audio/vo/s05.mp3",
   "chars": 167,
-  "generated": false
+  "generated": true
  },
  {
   "id": "s06",
@@ -70,7 +71,7 @@
   ],
   "file": "audio/vo/s06.mp3",
   "chars": 223,
-  "generated": false
+  "generated": true
  },
  {
   "section": "2 BACKGROUND",

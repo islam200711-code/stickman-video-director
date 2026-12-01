@@ -24,3 +24,12 @@ Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual
 - 2026-12-01T10:24:46.887Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 sfx
 - 2026-12-01T10:25:15.426Z · EPISODE_001 · stage → render
 - 2026-12-01T10:25:17.499Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 sfx
+- 2026-12-01T10:31:29.187Z · EPISODE_001 · render ok in 371s → EPISODES/EPISODE_001/final/EPISODE_001.mp4
+- 2026-12-01T10:31:47.290Z · EPISODE_001 · qc PASS 12/12 (I=-14.5 LUFS, TP=-1.2 dBTP)
+- 2026-12-01T10:31:59.097Z · EPISODE_001 · stage → thumbnail
+- 2026-12-01T10:32:09.140Z · EPISODE_001 · 3 thumbnail concepts rendered; selected #1 (234 KB)
+- 2026-12-01T10:32:27.498Z · EPISODE_001 · 3 thumbnail concepts rendered; selected #1 (239 KB)
+- 2026-12-01T10:32:37.286Z · EPISODE_001 · stage → seo
+- 2026-12-01T10:32:55.337Z · EPISODE_001 · qc PASS 12/12 (I=-14.5 LUFS, TP=-1.2 dBTP)
+- 2026-12-01T10:32:56.209Z · EPISODE_001 · package READY FOR APPROVAL
+- 2026-12-01T10:33:06.477Z · EPISODE_001 · stage → awaiting_approval

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "stage": "render",
- "menu": "categories",
+ "stage": "topic_select",
+ "menu": "topics",
  "category": {
   "id": 1,
   "name": "MONEY & FINANCE"
@@ -62,13 +62,13 @@
    },
    "category": "01 MONEY & FINANCE",
    "created": "2026-12-01T10:17:10.318Z",
-   "stage": "render",
+   "stage": "awaiting_approval",
    "approvals": {
     "topic": "2026-12-01T10:17:10.318Z"
    },
    "render": "running",
    "voice": "Christian - Warm Documentary Narrator (KMLpM4tgKxYUlv81Ue0p, eleven_v4)",
-   "quotaNote": "needs 9624 chars, 8936 remaining"
+   "quotaNote": "opening preview ready; full narration blocked by ElevenLabs quota (needs 9624, had 8936)"
   }
  },
  "history": [
@@ -119,6 +119,34 @@
   {
    "t": "2026-12-01T10:25:15.425Z",
    "event": "EPISODE_001 stage → render"
+  },
+  {
+   "t": "2026-12-01T10:31:59.093Z",
+   "event": "EPISODE_001 stage → thumbnail"
+  },
+  {
+   "t": "2026-12-01T10:32:09.139Z",
+   "event": "EPISODE_001 thumbnails"
+  },
+  {
+   "t": "2026-12-01T10:32:27.495Z",
+   "event": "EPISODE_001 thumbnails"
+  },
+  {
+   "t": "2026-12-01T10:32:37.285Z",
+   "event": "EPISODE_001 stage → seo"
+  },
+  {
+   "t": "2026-12-01T10:32:56.208Z",
+   "event": "EPISODE_001 package ready"
+  },
+  {
+   "t": "2026-12-01T10:33:06.476Z",
+   "event": "EPISODE_001 stage → awaiting_approval"
+  },
+  {
+   "t": "2026-12-01T10:33:13.812Z",
+   "event": "back → topics"
   }
  ]
 }

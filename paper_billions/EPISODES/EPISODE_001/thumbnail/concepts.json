@@ -13,21 +13,21 @@
     "camera": [
      {
       "t": 0,
-      "x": 560,
-      "y": 330,
-      "zoom": 1.12
+      "x": 640,
+      "y": 360,
+      "zoom": 1.05
      }
     ],
     "characters": [
      {
       "id": "june",
       "design": "retail_saver_june",
-      "scale": 1.5,
-      "y": 860,
+      "scale": 1.35,
+      "y": 840,
       "path": [
        {
         "t": 0,
-        "x": 1020
+        "x": 960
        }
       ],
       "facing": -1,
@@ -49,10 +49,10 @@
      {
       "type": "chart",
       "layer": "main",
-      "x": 120,
-      "y": 250,
-      "w": 560,
-      "h": 320,
+      "x": 110,
+      "y": 360,
+      "w": 520,
+      "h": 300,
       "color": "#C99A3B",
       "data": [
        4368,
@@ -74,22 +74,22 @@
     "color": "#C8372D",
     "x": 60,
     "y": 40,
-    "size": 104,
-    "maxWidth": 620
+    "size": 92,
+    "maxWidth": 560
    },
    "sub": {
     "text": "from its record",
-    "x": 90,
-    "y": 250
+    "x": 110,
+    "y": 290
    },
    "arrow": {
     "from": [
-     430,
-     300
+     420,
+     420
     ],
     "to": [
-     600,
-     560
+     560,
+     640
     ],
     "color": "#C8372D"
    }
@@ -107,8 +107,8 @@
      {
       "t": 0,
       "x": 640,
-      "y": 380,
-      "zoom": 1.25
+      "y": 280,
+      "zoom": 1.15
      }
     ],
     "characters": [
@@ -165,9 +165,9 @@
    },
    "headline": {
     "text": "What broke gold?",
-    "x": 330,
-    "y": 30,
-    "size": 96,
+    "x": 380,
+    "y": 24,
+    "size": 84,
     "maxWidth": 700
    },
    "badge": {

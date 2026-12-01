@@ -1,0 +1,3 @@
+{"narrator": "see voice_settings.json (locked to TEST_000)", "segments_generated": ["s01","s02","s03","s04","s05","s06"], "segments_pending": "s07–s49 (quota)",
+ "music": "AUDIO/MUSIC/clock-bed-amin.wav (original, synthesised), volume 0.5, ducked to 35% under VO",
+ "sfx": "AUDIO/SOUND_EFFECTS original kit + coins.wav (Kenney, CC0)", "master": "two-pass loudnorm, -14 LUFS / -1.5 dBTP target; measured -14.5 LUFS / -1.2 dBTP"}
