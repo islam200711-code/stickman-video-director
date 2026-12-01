@@ -1,0 +1,37 @@
+{
+ "_doc": "DRAFT v2 registry entry: NOT LOCKED. The renderer currently reads the design from engine/paper/characters/CharacterAnatomy.ts (VICTOR_HALE_V2). On approval this becomes the locked source of truth.",
+ "victor_hale_v2": {
+  "status": "draft",
+  "version": "2.0-draft",
+  "name": "Victor Hale (fictional CEO)",
+  "style": "detailed editorial head + articulated stickman body",
+  "height_heads": 5.8,
+  "head": {
+   "jaw": "square",
+   "chin_cleft": true,
+   "age": "mature (50s)",
+   "hair": "swept-back dark hair with silver temples and a front wave",
+   "eyes": "slate-blue, hooded"
+  },
+  "outfit": [
+   "dark navy two-button suit jacket",
+   "white shirt, point collar",
+   "burgundy tie",
+   "white pocket square",
+   "steel watch (left wrist)",
+   "polished dark oxford shoes"
+  ],
+  "palette": {
+   "suit": "#1E2A40",
+   "lapel": "#2C3B57",
+   "shirt": "#F7F4EC",
+   "tie": "#6E1C2B",
+   "shoes": "#1A1310",
+   "watch": "#C9CCD0",
+   "skin": "#EBC6A0",
+   "hair": "#3A3532",
+   "silver": "#B4AEA5"
+  },
+  "personality": "Ambitious, strategic, confident, occasionally confrontational."
+ }
+}

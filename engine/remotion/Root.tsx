@@ -5,6 +5,7 @@ import {VideoSpec, resolution, totalFrames, type VideoSpecInput} from '../schema
 import demo from './demo-spec.json';
 import {PaperVideo} from '../paper/PaperVideo';
 import type {PaperSpec} from '../paper/types';
+import {CharacterSheet, WalkPreview} from '../paper/characters/CharacterSheet';
 
 export const RemotionRoot: React.FC = () => (<>
   <Composition
@@ -25,4 +26,7 @@ export const RemotionRoot: React.FC = () => (<>
     durationInFrames={24} fps={24} width={1280} height={720}
     calculateMetadata={({props}) => ({durationInFrames: Math.round(props.spec.duration * props.spec.fps), fps: props.spec.fps, width: props.spec.width, height: props.spec.height})}
   />
+  {/* PAPER BILLIONS v2 character design sheets (draft, for approval) */}
+  <Composition id="PBCharacterSheet" component={CharacterSheet} defaultProps={{page: 'turnaround'}} durationInFrames={1} fps={24} width={1920} height={1080} />
+  <Composition id="PBWalkPreview" component={WalkPreview} durationInFrames={360} fps={24} width={1920} height={1080} />
 </>);
