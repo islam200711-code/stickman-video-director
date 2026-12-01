@@ -11,10 +11,10 @@ import {Character} from './Character';
 import {Chart, Figure, Headline, WorldMap, Tag} from './graphics';
 import type {Scene} from './types';
 
-const DEPTH = {bg: 0.3, mid: 0.65, main: 1, fg: 1.35};
+export const DEPTH = {bg: 0.3, mid: 0.65, main: 1, fg: 1.35};
 
 /** Parallax: a layer at depth d moves d× the camera offset and scales with zoom^d. */
-const layerTransform = (cam: {x: number; y: number; zoom: number}, d: number) => {
+export const layerTransform = (cam: {x: number; y: number; zoom: number}, d: number) => {
   const z = Math.pow(cam.zoom, d);
   return `translate(${W / 2},${H / 2}) scale(${z}) translate(${-W / 2 - (cam.x - W / 2) * d},${-H / 2 - (cam.y - H / 2) * d})`;
 };

@@ -37,3 +37,35 @@ The code is in `engine/paper/characters/`:
 - The phone prop is small.
 - Clothing secondary motion is limited to tie lag and hem flare. The jacket doesn't yet react separately to torso twist.
 - Phases 3–7 have not started (remaining cast, scene integration with the action controllers, and the A–J animation test). They wait for your approval.
+
+---
+## Phases 3–6 (after "continue"): still DRAFT, NOT LOCKED
+
+Victor Hale is the anatomy and rendering standard for the whole cast.
+
+| Character | Silhouette | Head | Wardrobe |
+|---|---|---|---|
+| Ruth Calder (fictional senator) | Narrower shoulders, nipped waist, 0.95 scale | Soft jaw, silver bob, gold glasses, lashes, lips, pearl earrings | Navy tailored jacket and pencil skirt, blouse, pearls, flag pin, pumps |
+| Li Wei (fictional tech executive) | Slim, 1.0 scale | Angular face, black side-parted hair, thin black glasses | Charcoal slim one-button jacket, open black shirt, loafers |
+| Alex Morris (journalist) | Average build, 0.99 scale | Tousled brown hair, stubble, younger face | Olive field jacket with pockets, light-blue open shirt, camera strap, tan boots |
+
+**New files**
+- `*_v2_turnaround.jpg`, `*_v2_faces.jpg` and `*_v2_motion.jpg` for Ruth, Li Wei and Alex.
+- `cast_v2_lineup.jpg`.
+- `cast_v2_animation_test.mp4`: 30 s, 1280×720, 24 fps, covering beats A–J.
+
+**Performance controller** (`PerformanceController.ts`):
+- **Gait** is driven by distance, so feet stay locked at any speed.
+- **Stopping:** the planted foot holds while the trailing foot steps in.
+- **Turning:** the head leads the body by 0.12 s.
+- **Actions** run anticipation → overshooting attack → hold → settle. Arms trail by 0.06 s and the head leads by 0.04 s.
+- **Targets** are converted from world space, so pointing, the document pickup and the handshake hit real positions.
+- **Sitting and standing** keep the feet planted and use an anticipatory forward lean.
+
+### Known issues
+- Ruth's bob reads helmet-like from the side and back; it needs more shape and strand breaks.
+- Ruth's phone prop is hard to see during the "phone" beat.
+- Turning in place rotates the feet around the pelvis (with small foot lifts) rather than doing real pivot steps.
+- Hands use one silhouette per pose from every view; there are no per-view hand drawings yet.
+- The jacket doesn't yet react separately to torso twist beyond tie lag and hem flare.
+- Walk start-up blends from standing over 0.35 s, which can show a slight foot shift on the first step.

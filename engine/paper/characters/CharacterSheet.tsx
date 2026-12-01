@@ -2,7 +2,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {C, FONT} from '../style';
-import {VICTOR_HALE_V2 as V} from './CharacterAnatomy';
+import {CAST_V2, type DesignV2} from './CharacterAnatomy';
 import {CharacterModel} from './CharacterModel';
 import {basePose, keyPose} from './CharacterMotion';
 import {walkPose} from './WalkCycle';
@@ -25,29 +25,29 @@ const Frame: React.FC<{title: string; sub: string; children: React.ReactNode}> =
 );
 const Label: React.FC<{x: number; y: number; t: string; size?: number}> = ({x, y, t, size = 22}) => <text x={x} y={y} textAnchor="middle" fontFamily={FONT.head} fontWeight={800} fontSize={size} fill={C.ink} letterSpacing={2}>{t}</text>;
 
-function Turnaround() {
+function Turnaround({V}: {V: DesignV2}) {
   const A = V.anatomy, px = 135, gy = 1000;
   const pose = basePose(A, 'neutral');
   const views: [number, string][] = [[0, 'FRONT'], [38, 'THREE-QUARTER'], [90, 'SIDE'], [180, 'BACK']];
-  return (<Frame title="VICTOR HALE — character design v2" sub="Fictional CEO · detailed editorial head on an articulated stickman body · ≈5.8 heads tall · front / ¾ / side / back from one rig">
+  return (<Frame title={`${V.name.toUpperCase()} — character design v2`} sub={`${V.role} · detailed editorial head on an articulated stickman body · ≈5.8 heads tall · front / ¾ / side / back from one rig`}>
     {Array.from({length: 7}).map((_, i) => <g key={i}><line x1={80} x2={1840} y1={gy - i * px} y2={gy - i * px} stroke={C.ink} strokeOpacity={0.12} strokeDasharray="8 8" /><text x={70} y={gy - i * px - 6} textAnchor="end" fontFamily={FONT.body} fontSize={16} fill={C.inkSoft}>{i}</text></g>)}
     {views.map(([th, name], i) => <g key={name}><CharacterModel d={V} pose={pose} theta={th} x={300 + i * 440} groundY={gy} px={px} id={`t${i}`} /><Label x={300 + i * 440} y={gy + 50} t={name} /></g>)}
   </Frame>);
 }
 
-function Faces() {
+function Faces({V}: {V: DesignV2}) {
   const names = Object.keys(EXPRESSIONS) as ExprName[];
   const hp = 240;
-  return (<Frame title="VICTOR HALE — facial expression sheet" sub="12 expressions built from coordinated brow · lid · cheek · mouth · gaze controls (ExpressionController.ts)">
+  return (<Frame title={`${V.name.toUpperCase()} — facial expression sheet`} sub="12 expressions built from coordinated brow · lid · cheek · mouth · gaze controls (ExpressionController.ts)">
     {names.map((n, i) => {const cx = 190 + (i % 6) * 305, cy = 330 + Math.floor(i / 6) * 390;
       return <g key={n}><g transform={`translate(${cx},${cy}) scale(${hp})`}><Head d={V} e={EXPRESSIONS[n]} view="front" id={`f${i}`} /></g><Label x={cx} y={cy + 172} t={n.toUpperCase()} size={20} /></g>;})}
     {(['front', 'q3', 'side', 'back'] as const).map((v, i) => <g key={v}><g transform={`translate(${1760},${190 + i * 0}) scale(0)`} /></g>)}
   </Frame>);
 }
 
-function Details() {
+function Details({V}: {V: DesignV2}) {
   const A = V.anatomy;
-  return (<Frame title="VICTOR HALE — head views · hands · footwear · wardrobe" sub="Hands: palm + articulated fingers and thumb · shoes with heel/ball/toe pivots · outfit as separate reusable components">
+  return (<Frame title={`${V.name.toUpperCase()} — head views · hands · footwear · wardrobe`} sub="Hands: palm + articulated fingers and thumb · shoes with heel/ball/toe pivots · outfit as separate reusable components">
     {(['front', 'q3', 'side', 'back'] as const).map((v, i) => <g key={v}><g transform={`translate(${170 + i * 260},330) scale(260)`}><Head d={V} e={EXPRESSIONS.neutral} view={v} id={`hv${i}`} /></g><Label x={170 + i * 260} y={500} t={v === 'q3' ? '¾ VIEW' : v.toUpperCase()} size={18} /></g>)}
     {HAND_POSES.map((h, i) => {const x = 1150 + (i % 3) * 250, y = 200 + Math.floor(i / 3) * 175;
       return <g key={h}><Hand d={V} pose={h} x={x - 60} y={y} angle={0} px={520} flip /><Label x={x} y={y + 85} t={h.toUpperCase()} size={16} /></g>;})}
@@ -66,11 +66,11 @@ function Details() {
   </Frame>);
 }
 
-function Motion() {
+function Motion({V}: {V: DesignV2}) {
   const A = V.anatomy, px = 72;
   const phases = ['CONTACT', 'DOWN', 'PASSING', 'UP', 'CONTACT', 'DOWN', 'PASSING', 'UP'];
   const step = 2 * 0.55 / 8; // body travel per eighth (normal walk)
-  return (<Frame title="VICTOR HALE — 8-phase walk cycle + key poses" sub="Walk: contact · down · passing · up (×2) — planted feet locked in world space (no sliding) · key poses from the performance library">
+  return (<Frame title={`${V.name.toUpperCase()} — 8-phase walk cycle + key poses`} sub="Walk: contact · down · passing · up (×2) — planted feet locked in world space (no sliding) · key poses from the performance library">
     <line x1={60} x2={1860} y1={520} y2={520} stroke={C.ink} strokeWidth={2} />
     {phases.map((ph, i) => {const w = walkPose(i / 8, 'normal', A); const x = 140 + i * 225;
       return <g key={i}><CharacterModel d={V} pose={w} theta={90} x={x} groundY={520} px={px} id={`w${i}`} />
@@ -85,14 +85,25 @@ function Motion() {
   </Frame>);
 }
 
-export const CharacterSheet: React.FC<{page: string}> = ({page}) =>
-  page === 'faces' ? <Faces /> : page === 'details' ? <Details /> : page === 'motion' ? <Motion /> : <Turnaround />;
+function Cast() {
+  const A = CAST_V2.victor.anatomy, px = 140, gy = 1000;
+  const list = Object.values(CAST_V2);
+  return (<Frame title="PAPER BILLIONS — core cast v2" sub="One anatomy and rendering standard (set by Victor Hale) · individual heads, silhouettes, wardrobes and walk styles">
+    {list.map((V, i) => <g key={V.key}><CharacterModel d={V} pose={basePose(V.anatomy, (['confident', 'determined', 'suspicious', 'neutral'] as const)[i])} theta={[30, -30, 25, -25][i]} x={290 + i * 450} groundY={gy} px={px} id={`c${i}`} />
+      <Label x={290 + i * 450} y={gy + 44} t={V.name.toUpperCase()} size={24} /><text x={290 + i * 450} y={gy + 70} textAnchor="middle" fontFamily={FONT.body} fontSize={17} fill={C.inkSoft}>{V.role}</text></g>)}
+  </Frame>);
+}
+export const CharacterSheet: React.FC<{page: string; who?: string}> = ({page, who = 'victor'}) => {
+  const V = CAST_V2[who] ?? CAST_V2.victor;
+  return page === 'cast' ? <Cast /> : page === 'faces' ? <Faces V={V} /> : page === 'details' ? <Details V={V} /> : page === 'motion' ? <Motion V={V} /> : <Turnaround V={V} />;
+};
 
 /** Animated preview: walk styles in side view + a turn to camera. World-space travel = walk speed, so locked feet must not slide. */
 import {useCurrentFrame} from 'remotion';
 import {walkSpeed, type WalkStyle} from './WalkCycle';
 import {WALK_STYLES} from './WalkCycle';
 export const WalkPreview: React.FC = () => {
+  const V = CAST_V2.victor;
   const f = useCurrentFrame(), t = f / 24, A = V.anatomy, px = 110, gy = 900;
   const seq: [WalkStyle, number][] = [['normal', 4], ['confident', 4], ['tired', 4], ['nervous', 3]];
   let t0 = 0, style: WalkStyle = 'normal';

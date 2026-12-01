@@ -6,6 +6,7 @@ import demo from './demo-spec.json';
 import {PaperVideo} from '../paper/PaperVideo';
 import type {PaperSpec} from '../paper/types';
 import {CharacterSheet, WalkPreview} from '../paper/characters/CharacterSheet';
+import {AnimationTest} from '../paper/characters/AnimationTest';
 
 export const RemotionRoot: React.FC = () => (<>
   <Composition
@@ -28,5 +29,6 @@ export const RemotionRoot: React.FC = () => (<>
   />
   {/* PAPER BILLIONS v2 character design sheets (draft, for approval) */}
   <Composition id="PBCharacterSheet" component={CharacterSheet} defaultProps={{page: 'turnaround'}} durationInFrames={1} fps={24} width={1920} height={1080} />
+  <Composition id="PBAnimTest" component={AnimationTest} durationInFrames={720} fps={24} width={1280} height={720} />
   <Composition id="PBWalkPreview" component={WalkPreview} durationInFrames={360} fps={24} width={1920} height={1080} />
 </>);
