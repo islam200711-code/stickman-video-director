@@ -12,3 +12,4 @@ Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual
 - 2026-12-01 · TEST_000 · (manual) ElevenLabs narration generated: voice Christian (KMLpM4tgKxYUlv81Ue0p), eleven_v4, 3 segments, ~305 chars; s3 pause 3.30–3.83s removed → s3_tight.wav
 - 2026-12-01 · CHAR-v2 · (manual) Phase 1: Victor Hale v2 draft sheets + walk preview rendered; rig tests 22/22 pass; awaiting approval (not locked)
 - 2026-12-01 · CHAR-v2 · (manual) Phases 3–6: Ruth/Li/Alex drafts, performance controller, A–J animation test (30 s, 24 fps) rendered; awaiting approval
+- 2026-12-01 · STYLE · (manual) Visual identity v1 APPROVED by user from TEST_000; locked as channel style

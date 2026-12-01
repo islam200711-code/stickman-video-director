@@ -2,44 +2,121 @@
   "_doc": "PAPER BILLIONS reusable character registry. Approved designs are locked: change a character only by adding a new version id. Read by engine/paper/Character.tsx.",
   "characters": {
     "ceo_victor_hale": {
-      "name": "Victor Hale (fictional)", "role": "ceo", "version": 1,
-      "build": {"height": 1.08, "width": 0.92, "head": 1.0},
-      "hair": {"style": "slick", "color": "#2a2420"},
-      "suit": "#22344F", "shirt": "#FBF7EE", "tie": "#C8372D", "trousers": "#1d2a3e", "shoes": "#1D1B19",
-      "accessories": ["pocket-square"],
+      "name": "Victor Hale (fictional)",
+      "role": "ceo",
+      "version": 1,
+      "build": {
+        "height": 1.08,
+        "width": 0.92,
+        "head": 1.0
+      },
+      "hair": {
+        "style": "slick",
+        "color": "#2a2420"
+      },
+      "suit": "#22344F",
+      "shirt": "#FBF7EE",
+      "tie": "#C8372D",
+      "trousers": "#1d2a3e",
+      "shoes": "#1D1B19",
+      "accessories": [
+        "pocket-square"
+      ],
       "brows": "sharp"
     },
     "senator_ruth_calder": {
-      "name": "Sen. Ruth Calder (fictional)", "role": "politician", "version": 1,
-      "build": {"height": 0.94, "width": 1.12, "head": 1.04},
-      "hair": {"style": "bob", "color": "#e9e4da"},
-      "suit": "#7A2E3A", "shirt": "#FBF7EE", "tie": null, "trousers": "#4e1f27", "shoes": "#1D1B19",
-      "accessories": ["glasses", "flag-pin", "pearls"],
+      "name": "Sen. Ruth Calder (fictional)",
+      "role": "politician",
+      "version": 1,
+      "build": {
+        "height": 0.94,
+        "width": 1.12,
+        "head": 1.04
+      },
+      "hair": {
+        "style": "bob",
+        "color": "#e9e4da"
+      },
+      "suit": "#7A2E3A",
+      "shirt": "#FBF7EE",
+      "tie": null,
+      "trousers": "#4e1f27",
+      "shoes": "#1D1B19",
+      "accessories": [
+        "glasses",
+        "flag-pin",
+        "pearls"
+      ],
       "brows": "soft"
     },
     "anon_trader": {
-      "name": "Trader (anonymous)", "role": "investor", "version": 1,
-      "build": {"height": 1.0, "width": 1.0, "head": 0.96},
-      "hair": {"style": "short", "color": "#3b302a"},
-      "suit": "#5B6670", "shirt": "#FBF7EE", "tie": "#2F7D4F", "trousers": "#3d454d", "shoes": "#1D1B19",
-      "accessories": ["lanyard"],
+      "name": "Trader (anonymous)",
+      "role": "investor",
+      "version": 1,
+      "build": {
+        "height": 1.0,
+        "width": 1.0,
+        "head": 0.96
+      },
+      "hair": {
+        "style": "short",
+        "color": "#3b302a"
+      },
+      "suit": "#5B6670",
+      "shirt": "#FBF7EE",
+      "tie": "#2F7D4F",
+      "trousers": "#3d454d",
+      "shoes": "#1D1B19",
+      "accessories": [
+        "lanyard"
+      ],
       "brows": "soft"
     },
     "anon_banker": {
-      "name": "Banker (anonymous)", "role": "banker", "version": 1,
-      "build": {"height": 1.02, "width": 1.05, "head": 0.98},
-      "hair": {"style": "bald-sides", "color": "#6b5d52"},
-      "suit": "#2E2B29", "shirt": "#FBF7EE", "tie": "#C99A3B", "trousers": "#24211f", "shoes": "#1D1B19",
+      "name": "Banker (anonymous)",
+      "role": "banker",
+      "version": 1,
+      "build": {
+        "height": 1.02,
+        "width": 1.05,
+        "head": 0.98
+      },
+      "hair": {
+        "style": "bald-sides",
+        "color": "#6b5d52"
+      },
+      "suit": "#2E2B29",
+      "shirt": "#FBF7EE",
+      "tie": "#C99A3B",
+      "trousers": "#24211f",
+      "shoes": "#1D1B19",
       "accessories": [],
       "brows": "sharp"
     },
     "citizen_worker": {
-      "name": "Worker (anonymous)", "role": "worker", "version": 1,
-      "build": {"height": 0.98, "width": 1.08, "head": 1.0},
-      "hair": {"style": "curly", "color": "#2a2420"},
-      "suit": "#C99A3B", "shirt": "#C99A3B", "tie": null, "trousers": "#3C5A80", "shoes": "#5a4632",
-      "accessories": ["hardhat"],
+      "name": "Worker (anonymous)",
+      "role": "worker",
+      "version": 1,
+      "build": {
+        "height": 0.98,
+        "width": 1.08,
+        "head": 1.0
+      },
+      "hair": {
+        "style": "curly",
+        "color": "#2a2420"
+      },
+      "suit": "#C99A3B",
+      "shirt": "#C99A3B",
+      "tie": null,
+      "trousers": "#3C5A80",
+      "shoes": "#5a4632",
+      "accessories": [
+        "hardhat"
+      ],
       "brows": "soft"
     }
-  }
+  },
+  "locked": true,
+  "approved_on": "2026-12-01"
 }

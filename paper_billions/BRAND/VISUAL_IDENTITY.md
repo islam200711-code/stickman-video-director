@@ -1,5 +1,7 @@
 # PAPER BILLIONS — Editorial Motion World: visual identity
 
+> **Status: APPROVED, v1 (2026-12-01).** This is the official channel style. The reference is `EPISODES/TEST_000` and `BRAND/reference/approved-v1-*.jpg`. Any change needs a v2 and approval.
+
 An original 2D world built from layered paper, ink outlines and editorial caricature. It takes inspiration from the broad genre of illustrated financial storytelling; it copies no existing channel's characters, compositions, thumbnails or assets.
 
 ## Palette

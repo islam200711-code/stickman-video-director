@@ -1,0 +1,21 @@
+{
+  "channel": "PAPER BILLIONS",
+  "style": {
+    "id": "paper-billions-editorial-v1",
+    "status": "APPROVED",
+    "approved_on": "2026-12-01",
+    "approved_reference": "EPISODES/TEST_000 (final/TEST_000.mp4) + BRAND/reference/approved-v1-*.jpg",
+    "renderer": "engine/paper (Remotion composition: PaperBillions)",
+    "tokens": "engine/paper/style.ts",
+    "rule": "Every episode and Short uses this style. Changes to palette, typography, character rig, paper texture or transitions require a new style version (v2) and user approval; v1 stays renderable."
+  },
+  "language": "en-US",
+  "audience": "United States first, international",
+  "formats": {
+    "long": {"width": 1280, "height": 720, "fps": 24, "minutes": [12, 20], "final_master": "1920x1080 when approved for publishing"},
+    "short": {"width": 720, "height": 1280, "fps": 24, "seconds": [45, 60]}
+  },
+  "narrator": "CONFIG/voice.json",
+  "characters": "ASSETS/CHARACTERS/characters.json",
+  "publishing": {"auto_publish": false}
+}
