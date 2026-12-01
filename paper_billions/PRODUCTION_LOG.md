@@ -33,3 +33,15 @@ Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual
 - 2026-12-01T10:32:55.337Z · EPISODE_001 · qc PASS 12/12 (I=-14.5 LUFS, TP=-1.2 dBTP)
 - 2026-12-01T10:32:56.209Z · EPISODE_001 · package READY FOR APPROVAL
 - 2026-12-01T10:33:06.477Z · EPISODE_001 · stage → awaiting_approval
+- 2026-12-01T12:48:47.035Z · TEST_001 · build ok: 4 scenes, 36.6s, 14 captions, 0 manual sfx, 58 event-driven cues
+- 2026-12-01T12:49:00.649Z · TEST_001 · build ok: 4 scenes, 36.6s, 14 captions, 0 manual sfx, 57 event-driven cues
+- 2026-12-01T12:50:02.256Z · TEST_001 · build ok: 4 scenes, 36.6s, 14 captions, 0 manual sfx, 57 event-driven cues
+- 2026-12-01T12:54:03.647Z · TEST_001 · render ok in 241s → EPISODES/TEST_001/final/TEST_001.mp4
+- 2026-12-01T12:58:23.086Z · TEST_001 · qc FAIL 17/19 (I=-14.3 LUFS, TP=-1.1 dBTP)
+- 2026-12-01T13:00:01.069Z · TEST_001 · build ok: 4 scenes, 36.6s, 14 captions, 0 manual sfx, 57 event-driven cues
+- 2026-12-01T13:04:14.061Z · TEST_001 · render ok in 252s → EPISODES/TEST_001/final/TEST_001.mp4
+- 2026-12-01T13:08:24.083Z · TEST_001 · qc FAIL 18/19 (I=-14.3 LUFS, TP=-1.2 dBTP)
+- 2026-12-01T13:10:11.397Z · TEST_000 · build ok: 3 scenes, 22.6s, 9 captions, 16 manual sfx, 0 event-driven cues
+- 2026-12-01T13:10:13.987Z · EPISODE_001 · build ok: 6 scenes, 72s, 32 captions, 25 manual sfx, 0 event-driven cues
+- 2026-12-01T13:13:11.055Z · TEST_001 · qc PASS 19/19 (I=-14.3 LUFS, TP=-1.2 dBTP)
+- 2026-12-01 · TEST_001 · (manual) sound design + character direction demo: 57 event-driven cues, QC 19/19 PASS (VO margin 14.5 dB, sync median 7.1 ms)

@@ -74,22 +74,32 @@ export const PaperVideo: React.FC<{spec: PaperSpec}> = ({spec}) => {
       <div style={{position: 'absolute', inset: 0, transformOrigin: 'left center', transform: `perspective(1400px) rotateY(${-e * 92}deg)`, filter: `brightness(${1 - e * 0.4})`}}><SceneLayer s={prev} t={t - prev.start} /></div>
     </>);
   }
-  // music ducking under narration
+  // ---- multi-layer mix: L1 narration · L2 music · L3–L7 event-driven cues ----
   const m = spec.audio.music;
+  const Lg = {narration: 1, music: 1, character: 1, ambience: 1, action: 1, transition: 1, accent: 1, ...(spec.audio.layers ?? {})} as Record<string, number>;
+  const layerName: Record<number, string> = {3: 'character', 4: 'ambience', 5: 'action', 6: 'transition', 7: 'accent'};
   const voActive = (tt: number) => spec.audio.vo.some((v) => tt >= v.start - 0.25 && tt <= v.start + (v.duration ?? 0) + 0.35);
+  const voEnv = (tt: number) => {let a = 0; for (let d = -0.3; d <= 0.301; d += 0.1) a += voActive(tt + d) ? 1 : 0; return a / 7;}; // smoothed 0..1
+  const silence = (tt: number) => {for (const [a, z] of spec.audio.silences ?? []) {if (tt >= a - 0.15 && tt <= z + 0.1) return Math.min(1, Math.min(tt - (a - 0.15), z + 0.1 - tt) / 0.15);} return 0;};
+  const mutes = new Set<string>(((spec as unknown as {mute?: string[]}).mute) ?? []);
   return (
     <AbsoluteFill style={{backgroundColor: C.paper}}>
       {content}
       <Captions caps={spec.captions} t={t} />
-      {spec.audio.vo.map((v, k) => <Sequence key={`vo${k}`} from={Math.round(v.start * fps)}><Audio src={staticFile(v.src)} volume={v.volume} /></Sequence>)}
-      {spec.audio.sfx.map((v, k) => <Sequence key={`sfx${k}`} from={Math.max(0, Math.round(v.start * fps))}><Audio src={staticFile(v.src)} volume={v.volume} /></Sequence>)}
-      {m && <Sequence from={Math.round(m.start * fps)}><Audio src={staticFile(m.src)} volume={(f) => {
+      {!mutes.has('narration') && spec.audio.vo.map((v, k) => <Sequence key={`vo${k}`} from={Math.round(v.start * fps)}><Audio src={staticFile(v.src)} volume={v.volume * Lg.narration} /></Sequence>)}
+      {!mutes.has('action') && spec.audio.sfx.map((v, k) => <Sequence key={`sfx${k}`} from={Math.max(0, Math.round(v.start * fps))}><Audio src={staticFile(v.src)} volume={v.volume} /></Sequence>)}
+      {(spec.audio.cues ?? []).filter((c) => !mutes.has(layerName[c.layer])).map((c, k) => {
+        const from = Math.max(0, Math.round(c.start * fps));
+        const duck = c.layer === 4 ? 0.6 : 0.85; // keep narration intelligible: ambience and effects step back under the voice
+        return <Sequence key={`cue${k}`} from={from} durationInFrames={Math.max(1, Math.ceil(((c.duration ?? 1) + 0.1) * fps))}>
+          <Audio src={staticFile(c.src)} volume={(f) => Lg[layerName[c.layer]] * (1 - (1 - duck) * voEnv((from + f) / fps))} />
+        </Sequence>;
+      })}
+      {m && !mutes.has('music') && <Sequence from={Math.round(m.start * fps)}><Audio src={staticFile(m.src)} volume={(f) => {
         const tt = f / fps + m.start;
         const fadeIn = interpolate(tt, [m.start, m.start + 1.2], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         const fadeOut = interpolate(tt, [spec.duration - 1.8, spec.duration], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-        // smooth ducking: average VO activity over ±0.3s
-        let a = 0; for (let d = -0.3; d <= 0.3; d += 0.1) a += voActive(tt + d) ? 1 : 0; a /= 7;
-        return m.volume * fadeIn * fadeOut * (1 - (1 - m.duckTo) * a);
+        return Lg.music * m.volume * fadeIn * fadeOut * (1 - (1 - m.duckTo) * voEnv(tt)) * (1 - silence(tt));
       }} /></Sequence>}
     </AbsoluteFill>
   );

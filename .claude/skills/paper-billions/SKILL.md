@@ -48,17 +48,23 @@ After a topic is selected, run the whole production without per-step approvals. 
    - Write `storyboard/storyboard.md` with every required field per scene (`TEMPLATES/scene-plan.template.md`).
    - Write `storyboard/episode.json` in the PAPER BILLIONS schema (`engine/paper/types.ts`; example: `TEMPLATES/episode.example.json`), with a `chapters` array.
    - Characters come from `ASSETS/CHARACTERS/characters.json`: reuse existing ones, and only add new **versioned** ones. The style is the approved v1 (stickman body + detailed human head).
-6. **Render.**
+6. **Sound and character direction.**
+   - Set `"sound": {"auto": true, "profile": "<business|finance|politics|war|technology|investigative|success|failure>"}` in `episode.json`. Sound comes from scene events (`BRAND/AUDIO_BIBLE.md` v2).
+   - Direct characters with the v2 action set (`BRAND/ANIMATION_BIBLE.md`): conversations, listening, doors, documents, crowds.
+   - Add sparse `accents` (riser, low-hit, silence) only on real turning points.
+   - On a new machine, run `python3 scripts/paper_sound_library.py` once first.
+   - Review `storyboard/audio_plan.md`.
+7. **Render.**
    - `npx tsx scripts/paper.ts build <EP>`, then `stills <EP> …`. **Look at the stills** and fix cropping, overlaps or wrong labels.
-   - Then `render <EP>` and `qc <EP>`. Inspect frames from the final MP4.
+   - Then `render <EP>` and `qc <EP>`. QC now includes the audio checks: intelligibility, ducking, sync, repetition, cuts, silence and clipping. Inspect frames from the final MP4.
    - **Stop and report if rendering fails;** re-render only the scenes that failed.
-7. **Thumbnails.** Write `thumbnail/concepts.json` (3 concepts plus `selected`; schema in `engine/paper/PaperThumbnail.tsx`), run `pb thumbs`, then look at all 3 PNGs.
-8. **SEO.** In `seo/`, write:
+8. **Thumbnails.** Write `thumbnail/concepts.json` (3 concepts plus `selected`; schema in `engine/paper/PaperThumbnail.tsx`), run `pb thumbs`, then look at all 3 PNGs.
+9. **SEO.** In `seo/`, write:
    - `titles.md` (5 numbered titles and the recommended one);
    - `description.md` (with sources), `tags.txt` and `hashtags.txt`;
    - `pinned_comment.md`, `seo_report.md` (no invented search volumes) and `thumbnail_metadata.json`.
 
    Then run `pb chapters` to build chapters from the real final timeline.
-9. **Final gate.** Run `pb package`. It writes `qc/QC_REPORT.md` and sets `awaiting_approval`. Present the MP4, the thumbnail and the package to the user. **Never upload or publish without explicit approval.**
+10. **Final gate.** Run `pb package`. It writes `qc/QC_REPORT.md` and sets `awaiting_approval`. Present the MP4, the thumbnail and the package to the user. **Never upload or publish without explicit approval.**
 
 Each step appends to `PRODUCTION_LOG.md`.

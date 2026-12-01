@@ -1,0 +1,740 @@
+{
+ "id": "TEST_001",
+ "title": "Paper Billions: sound design & character direction demo",
+ "format": {
+  "fps": 24,
+  "width": 1280,
+  "height": 720
+ },
+ "_note": "Demo only. All companies, characters and numbers are fictional; the figure is labelled ILLUSTRATIVE.",
+ "sound": {
+  "auto": true,
+  "profile": "business"
+ },
+ "narration": [
+  {
+   "scene": "d1",
+   "file": "audio/vo/d1.mp3",
+   "start": 0.5,
+   "text": "Every big deal starts in a room like this. A door opens... a file lands on the table... and two people decide what a company is worth."
+  },
+  {
+   "scene": "d2",
+   "file": "audio/vo/d2.mp3",
+   "start": 10.8,
+   "text": "On one side, a seller who wants the highest price. On the other, a buyer who knows exactly how much risk they're taking."
+  },
+  {
+   "scene": "d3",
+   "file": "audio/vo/d3.mp3",
+   "start": 19.8,
+   "text": "When the deal goes public, the market answers in seconds."
+  },
+  {
+   "scene": "d4",
+   "file": "audio/vo/d4.mp3",
+   "start": 24.8,
+   "text": "But the money doesn't stay in one room. It crosses borders... and sometimes, it changes an entire industry."
+  }
+ ],
+ "sfx": [],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "The room"
+  },
+  {
+   "t": 10.5,
+   "title": "The negotiation"
+  },
+  {
+   "t": 24.3,
+   "title": "The money moves"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "d1",
+   "start": 0,
+   "environment": "boardroom",
+   "mood": "warm",
+   "soundProfile": "business",
+   "camera": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 340,
+     "zoom": 1.12
+    },
+    {
+     "t": 3.4,
+     "x": 930,
+     "y": 340,
+     "zoom": 1.16,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 7.0,
+     "x": 720,
+     "y": 350,
+     "zoom": 1.05,
+     "ease": "power2.inOut"
+    },
+    {
+     "t": 10.5,
+     "x": 700,
+     "y": 350,
+     "zoom": 1.06
+    }
+   ],
+   "objects": [
+    {
+     "type": "door",
+     "id": "door1",
+     "x": 1250,
+     "y": 600,
+     "w": 130,
+     "h": 270,
+     "open": [
+      3.6,
+      4.3
+     ],
+     "close": [
+      8.6,
+      9.2
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "enter": 3.9,
+     "path": [
+      {
+       "t": 3.9,
+       "x": 1315
+      },
+      {
+       "t": 5.75,
+       "x": 900,
+       "ease": "sine.inOut"
+      }
+     ],
+     "carry": {
+      "item": "folder"
+     },
+     "actions": [
+      {
+       "t": 3.9,
+       "do": "idle"
+      },
+      {
+       "t": 5.85,
+       "do": "place",
+       "item": "folder",
+       "target": {
+        "x": 820,
+        "y": 556
+       }
+      },
+      {
+       "t": 6.7,
+       "do": "idle"
+      },
+      {
+       "t": 7.6,
+       "do": "present"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "smug"
+      }
+     ],
+     "label": {
+      "text": "THE SELLER",
+      "t": 4.6,
+      "until": 6.8
+     }
+    },
+    {
+     "id": "buyer",
+     "design": "anon_banker",
+     "path": [
+      {
+       "t": 0,
+       "x": 520
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "sit"
+      },
+      {
+       "t": 6.4,
+       "do": "stand-up"
+      },
+      {
+       "t": 7.2,
+       "do": "listen"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      },
+      {
+       "t": 7.2,
+       "is": "focused"
+      }
+     ],
+     "label": {
+      "text": "THE BUYER",
+      "t": 7.3,
+      "until": 9.6
+     }
+    }
+   ],
+   "graphics": []
+  },
+  {
+   "id": "d2",
+   "start": 10.5,
+   "environment": "boardroom",
+   "mood": "neutral",
+   "soundProfile": "business",
+   "transitionIn": {
+    "type": "cut",
+    "duration": 0
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 700,
+     "y": 330,
+     "zoom": 1.3
+    },
+    {
+     "t": 4.0,
+     "x": 690,
+     "y": 330,
+     "zoom": 1.34,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 8.8,
+     "x": 680,
+     "y": 340,
+     "zoom": 1.22,
+     "ease": "power2.inOut"
+    }
+   ],
+   "objects": [
+    {
+     "type": "folder",
+     "id": "f1",
+     "x": 820,
+     "y": 556,
+     "appear": 0,
+     "until": 4.75,
+     "layer": "fg"
+    }
+   ],
+   "characters": [
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "path": [
+      {
+       "t": 0,
+       "x": 900
+      },
+      {
+       "t": 6.2,
+       "x": 900
+      },
+      {
+       "t": 7.2,
+       "x": 770,
+       "ease": "power1.inOut"
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "talk"
+      },
+      {
+       "t": 2.0,
+       "do": "decide"
+      },
+      {
+       "t": 3.0,
+       "do": "present"
+      },
+      {
+       "t": 5.0,
+       "do": "observe"
+      },
+      {
+       "t": 7.5,
+       "do": "handshake"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "smug"
+      },
+      {
+       "t": 2.0,
+       "is": "angry"
+      },
+      {
+       "t": 3.0,
+       "is": "smile"
+      },
+      {
+       "t": 5.0,
+       "is": "neutral"
+      },
+      {
+       "t": 7.5,
+       "is": "smile"
+      }
+     ]
+    },
+    {
+     "id": "buyer",
+     "design": "anon_banker",
+     "path": [
+      {
+       "t": 0,
+       "x": 520
+      },
+      {
+       "t": 6.4,
+       "x": 520
+      },
+      {
+       "t": 7.2,
+       "x": 600,
+       "ease": "power1.inOut"
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "listen"
+      },
+      {
+       "t": 2.2,
+       "do": "nod"
+      },
+      {
+       "t": 3.7,
+       "do": "shake-head"
+      },
+      {
+       "t": 4.4,
+       "do": "pick-up",
+       "target": {
+        "x": 820,
+        "y": 556
+       }
+      },
+      {
+       "t": 5.1,
+       "do": "hold-doc"
+      },
+      {
+       "t": 5.6,
+       "do": "investigate"
+      },
+      {
+       "t": 7.5,
+       "do": "handshake"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "focused"
+      },
+      {
+       "t": 3.7,
+       "is": "worried"
+      },
+      {
+       "t": 5.6,
+       "is": "focused"
+      },
+      {
+       "t": 7.5,
+       "is": "smile"
+      }
+     ]
+    }
+   ],
+   "graphics": []
+  },
+  {
+   "id": "d3",
+   "start": 19.3,
+   "environment": "trading-floor",
+   "mood": "warm",
+   "soundProfile": "finance",
+   "transitionIn": {
+    "type": "paper-slide",
+    "duration": 0.6
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 4.6,
+     "x": 740,
+     "y": 340,
+     "zoom": 1.12,
+     "ease": "power2.inOut"
+    }
+   ],
+   "accents": [
+    {
+     "t": 4.2,
+     "kind": "positive-lift"
+    }
+   ],
+   "characters": [
+    {
+     "id": "t1",
+     "design": "anon_trader",
+     "layer": "mid",
+     "scale": 0.62,
+     "path": [
+      {
+       "t": 0,
+       "x": 110
+      }
+     ],
+     "actions": [
+      {
+       "t": 0,
+       "do": "type"
+      },
+      {
+       "t": 2.3,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "design": "citizen_worker",
+     "layer": "mid",
+     "scale": 0.6,
+     "path": [
+      {
+       "t": 0,
+       "x": 1230
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "phone"
+      },
+      {
+       "t": 2.6,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "design": "anon_trader",
+     "path": [
+      {
+       "t": 0,
+       "x": 250
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "type"
+      },
+      {
+       "t": 2.0,
+       "do": "point"
+      },
+      {
+       "t": 3.4,
+       "do": "celebrate"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "focused"
+      },
+      {
+       "t": 3.4,
+       "is": "happy"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "chart",
+     "layer": "main",
+     "x": 470,
+     "y": 150,
+     "w": 600,
+     "h": 360,
+     "data": [
+      100,
+      104,
+      103,
+      109,
+      118,
+      116,
+      129,
+      141,
+      152
+     ],
+     "draw": [
+      1.4,
+      4.2
+     ],
+     "label": "DEAL ANNOUNCED \u00b7 SHARE PRICE",
+     "note": "ILLUSTRATIVE DATA",
+     "count": {
+      "from": 100,
+      "to": 152,
+      "prefix": "$"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "start": 24.3,
+   "environment": "world-map",
+   "mood": "neutral",
+   "soundProfile": "finance",
+   "transitionIn": {
+    "type": "paper-tear",
+    "duration": 0.7
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 5.0,
+     "x": 600,
+     "y": 330,
+     "zoom": 1.12,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 12.2,
+     "x": 640,
+     "y": 340,
+     "zoom": 1.06,
+     "ease": "sine.inOut"
+    }
+   ],
+   "accents": [
+    {
+     "t": 8.7,
+     "kind": "riser"
+    },
+    {
+     "t": 8.7,
+     "kind": "silence",
+     "dur": 0.75
+    },
+    {
+     "t": 8.7,
+     "kind": "low-hit"
+    }
+   ],
+   "characters": [
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "layer": "fg",
+     "scale": 0.95,
+     "y": 770,
+     "path": [
+      {
+       "t": 0,
+       "x": 150
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "observe"
+      },
+      {
+       "t": 3.0,
+       "do": "point"
+      },
+      {
+       "t": 8.7,
+       "do": "shock"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      },
+      {
+       "t": 8.7,
+       "is": "shock"
+      }
+     ]
+    },
+    {
+     "id": "buyer",
+     "design": "anon_banker",
+     "layer": "fg",
+     "scale": 0.95,
+     "y": 770,
+     "path": [
+      {
+       "t": 0,
+       "x": 1140
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "concern"
+      },
+      {
+       "t": 5.0,
+       "do": "investigate"
+      },
+      {
+       "t": 8.8,
+       "do": "shock"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "worried"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "map",
+     "focus": [
+      -20,
+      20
+     ],
+     "highlight": [
+      {
+       "id": "840",
+       "color": "#3C5A80",
+       "label": "SELLER",
+       "at": 1.0
+      },
+      {
+       "id": "826",
+       "color": "#C99A3B",
+       "label": "BUYER",
+       "at": 3.1
+      },
+      {
+       "id": "076",
+       "color": "#C99A3B",
+       "label": "SUPPLIER",
+       "at": 3.6
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        -74,
+        40.7
+       ],
+       "to": [
+        -0.1,
+        51.5
+       ],
+       "color": "#2F7D4F",
+       "dashed": true,
+       "draw": [
+        3.0,
+        4.4
+       ],
+       "ship": false
+      },
+      {
+       "from": [
+        -74,
+        40.7
+       ],
+       "to": [
+        -46.6,
+        -23.5
+       ],
+       "color": "#2F7D4F",
+       "dashed": true,
+       "draw": [
+        3.4,
+        5.0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "text": "$1.2B",
+     "sub": "ILLUSTRATIVE \u00b7 FICTIONAL DEAL",
+     "x": 820,
+     "y": 500,
+     "t": 8.7,
+     "until": 12.2,
+     "color": "#C8372D",
+     "count": {
+      "from": 0.1,
+      "to": 1.2,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "dur": 1.2
+     }
+    }
+   ]
+  }
+ ],
+ "end": 36.6
+}

@@ -1,0 +1,61 @@
+{
+ "intelligibility": {
+  "median_margin_db": 14.5,
+  "p10_margin_db": 6.9,
+  "min_margin_db": -0.2,
+  "pass": true
+ },
+ "music_ducking": {
+  "music_outside_vo_dbfs": -37.8,
+  "music_under_vo_dbfs": -42.5,
+  "duck_depth_db": 4.6,
+  "pass": true
+ },
+ "sync": {
+  "cues_measured": 14,
+  "median_abs_offset_ms": 7.1,
+  "p95_abs_offset_ms": 17.7,
+  "within_one_frame_pct": 100.0,
+  "pass": true
+ },
+ "repetition": {
+  "issues": [],
+  "pass": true
+ },
+ "abrupt_cuts": {
+  "count": 0,
+  "at_s": [],
+  "pass": true
+ },
+ "silence": {
+  "unintended_silent_seconds": 0.0,
+  "declared_silences": [
+   [
+    32.25,
+    33
+   ]
+  ],
+  "pass": true
+ },
+ "clipping": {
+  "final_samples_over_0.999": 0,
+  "max_sample": 0.8748,
+  "pass": true
+ },
+ "levels_dbfs": {
+  "narration_stem_rms": -25.7,
+  "beds_stem_rms": -32.9,
+  "beds_under_vo_rms": -37.7,
+  "music_stem_rms": -41.1
+ },
+ "counts": {
+  "cues": 57,
+  "by_layer": {
+   "3": 23,
+   "4": 4,
+   "5": 24,
+   "6": 3,
+   "7": 3
+  }
+ }
+}

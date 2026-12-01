@@ -77,6 +77,46 @@ function actionPose(a: Action, t: number, ph: number, seed: number): Pose {
     }
     case 'defeat':
       return P({lean: mix(0, 0.34), tilt: mix(0, 0.32), dy: 8 * ramp + br, aF: [0.02, 0.06], aB: [0.0, 0.05], lF: [0.05, 0.12], lB: [-0.02, 0.14]});
+    case 'listen': // arms folded, slow attentive nods, head tilted toward the speaker
+      return {...idle, aF: [mix(0.08, 0.55), mix(0.18, 2.1)], aB: [mix(-0.06, 0.5), mix(0.15, 2.05)], tilt: 0.06 + 0.04 * Math.max(0, Math.sin(t * 2.4))};
+    case 'nod':
+      return {...idle, tilt: 0.14 * Math.abs(S(t * 7)) * clamp01(1.4 - t)};
+    case 'shake-head':
+      return {...idle, tilt: 0.07 * S(t * 11) * clamp01(1.3 - t), dx: 2 * S(t * 11) * clamp01(1.3 - t)};
+    case 'shrug':
+      return {...idle, dy: -4 * ramp, aF: [mix(0.08, 0.7), mix(0.18, -1.1)], aB: [mix(-0.06, 0.55), mix(0.15, -1.1)], tilt: 0.08};
+    case 'investigate': // lean in, hand at chin, slow scanning
+      return {...idle, lean: mix(0, 0.24), aF: [mix(0.08, 0.5), mix(0.18, 2.3)], tilt: 0.08 + 0.05 * S(t * 1.3)};
+    case 'observe': // hands behind back, upright, small weight shifts
+      return {...idle, aF: [mix(0.08, -0.45), mix(0.18, -1.2)], aB: [mix(-0.06, -0.4), mix(0.15, -1.25)], tilt: -0.03 + 0.02 * S(t * 0.8)};
+    case 'present': // both hands open toward the board/chart
+      return {...idle, lean: mix(0, 0.05), aF: [mix(0.08, 1.25 + 0.06 * S(t * 2)), mix(0.18, 0.2)], aB: [mix(-0.06, 0.85), mix(0.15, 0.35)]};
+    case 'decide': { // raise fist, bring it down on the desk at t=0.35 (contact)
+      const k = t < 0.25 ? smooth(t / 0.25) : 1 - smooth((t - 0.25) / 0.12) * 0.75;
+      return {...idle, lean: 0.12, aF: [0.5 + 1.2 * k, 1.5], tilt: -0.05};
+    }
+    case 'concern': // hand to the back of the neck, head down
+      return {...idle, aF: [mix(0.08, 2.75), mix(0.18, 2.2)], tilt: mix(0, 0.16)};
+    case 'type':
+      return {...idle, lean: 0.12, aF: [0.85, 0.95 + 0.1 * S(t * 23)], aB: [0.75, 1.0 + 0.1 * S(t * 19 + 1)], tilt: 0.1};
+    case 'sit':
+      return P({dy: 62 * ramp + br * 1.5, lF: [1.5 * ramp, 1.5 * ramp], lB: [1.45 * ramp, 1.5 * ramp], aF: [0.6, 0.9], aB: [0.5, 0.9], lean: -0.05});
+    case 'stand-up': {
+      const k = 1 - smooth(t / 0.6);
+      return P({dy: 62 * k, lF: [1.5 * k, 1.5 * k], lB: [1.45 * k, 1.5 * k], lean: 0.2 * Math.sin(Math.PI * clamp01(t / 0.6)), aF: [0.3, 0.4], aB: [0.2, 0.4]});
+    }
+    case 'phone':
+      return {...idle, aF: [mix(0.08, 2.35), mix(0.18, 2.55)], tilt: 0.1};
+    case 'sign':
+      return {...idle, lean: 0.25, aF: [0.95 + 0.05 * S(t * 14), 1.05 + 0.06 * S(t * 9)], tilt: 0.18};
+    case 'open-door': { // reach for the handle, pull at t=0.45
+      const r = smooth(t / 0.3), pull = smooth((t - 0.45) / 0.4);
+      return {...idle, lean: 0.06, aF: [0.15 + 1.25 * r - 0.7 * pull, 0.1 + 0.9 * pull]};
+    }
+    case 'pick-up': case 'place': { // bend toward the table: contact at t=0.35
+      const k = Math.sin(Math.PI * clamp01(t / 0.7));
+      return {...idle, lean: 0.32 * k, aF: [0.4 + 0.9 * k, 0.15], tilt: 0.12 * k};
+    }
     default:
       return idle;
   }
@@ -86,7 +126,7 @@ const lerpPose = (a: Pose, b: Pose, w: number): Pose => {
   const l2 = (x: [number, number], y: [number, number]): [number, number] => [l(x[0], y[0]), l(x[1], y[1])];
   return {lean: l(a.lean, b.lean), tilt: l(a.tilt, b.tilt), dy: l(a.dy, b.dy), dx: l(a.dx, b.dx), aF: l2(a.aF, b.aF), aB: l2(a.aB, b.aB), lF: l2(a.lF, b.lF), lB: l2(a.lB, b.lB)};
 };
-const DEFAULT_EXPR: Partial<Record<Action, Expression>> = {shock: 'shock', anger: 'angry', argue: 'angry', fear: 'worried', celebrate: 'happy', defeat: 'sad', explain: 'focused', point: 'focused', think: 'focused', negotiate: 'smile', handshake: 'smile'};
+const DEFAULT_EXPR: Partial<Record<Action, Expression>> = {listen: 'focused', investigate: 'focused', observe: 'neutral', present: 'smile', decide: 'angry', concern: 'worried', shrug: 'neutral', sign: 'focused', type: 'focused', phone: 'focused', shock: 'shock', anger: 'angry', argue: 'angry', fear: 'worried', celebrate: 'happy', defeat: 'sad', explain: 'focused', point: 'focused', think: 'focused', negotiate: 'smile', handshake: 'smile'};
 
 export type CharState = {x: number; facing: 1 | -1; pose: Pose; expr: Expression; talking: boolean; moving: boolean; look: number; t: number};
 const STRIDE = 92;
@@ -223,7 +263,11 @@ export const Character: React.FC<{c: CharTrack; t: number; groundY: number}> = (
   const tie = [R(-3.5, hip[1] - torso + 8), R(3.5, hip[1] - torso + 8), R(5, hip[1] - torso + 50), R(0, hip[1] - torso + 57), R(-5, hip[1] - torso + 50)];
   const hand = (p: [number, number], k: string) => <circle key={k} cx={p[0]} cy={p[1]} r={8.5} fill={C.card} stroke={INK} strokeWidth={3} />;
   const shoe = (p: [number, number], k: string) => <path key={k} d={`M${p[0] - 7},${p[1] - 2} q2,-9 12,-7 q12,2 14,9 Z`} fill={d.shoes} stroke={INK} strokeWidth={3} strokeLinejoin="round" />;
-  const docProp = [...(c.actions ?? [])].reverse().find((a) => a.t <= t)?.do === 'hold-doc';
+  const curAct = [...(c.actions ?? [])].reverse().find((a) => a.t <= t);
+  const placed = (c.actions ?? []).find((a) => a.do === 'place' && t >= a.t + 0.35);
+  const carrying = c.carry && t >= (c.carry.from ?? -1) && t < (c.carry.until ?? Infinity) && !placed ? c.carry.item : null;
+  const docProp = curAct?.do === 'hold-doc' || curAct?.do === 'sign' || carrying === 'doc' || carrying === 'folder';
+  const phoneProp = curAct?.do === 'phone' || carrying === 'phone';
   return (
     <g transform={`translate(${st.x + pose.dx * st.facing},${c.y ?? groundY}) scale(${st.facing * s},${s})`}>
       <ellipse cx={0} cy={2} rx={46 * wd} ry={7} fill={INK} opacity={0.16} />
@@ -257,6 +301,8 @@ export const Character: React.FC<{c: CharTrack; t: number; groundY: number}> = (
         {d.accessories.includes('hardhat') && <path d={`M${hc[0] - hrx - 6},${hc[1] - hr * 0.35} Q${hc[0]},${hc[1] - hr * 1.6} ${hc[0] + hrx + 6},${hc[1] - hr * 0.35} Z`} fill={C.gold} stroke={INK} strokeWidth={3} />}
       </g>
       {limb(AF, d.suit, 15, 'af')}{hand(AF[2], 'hf')}
+      {carrying === 'briefcase' && <g transform={`translate(${AF[2][0]},${AF[2][1]})`}><path d="M-8,0 v-8 h16 v8" fill="none" stroke={INK} strokeWidth={3} /><rect x={-26} y={0} width={52} height={36} rx={4} fill="#5a3a22" stroke={INK} strokeWidth={3} /><path d="M-26,12 h52" stroke={INK} strokeWidth={1.6} opacity={0.6} /></g>}
+      {phoneProp && <rect x={AF[2][0] - 5} y={AF[2][1] - 18} width={11} height={20} rx={2} fill={INK} />}
       {docProp && <g transform={`translate(${AF[2][0] + 4},${AF[2][1] - 30}) rotate(-8)`}><rect width={38} height={50} fill={C.card} stroke={INK} strokeWidth={2.6} /><path d="M7,12 h24 M7,20 h24 M7,28 h16" stroke={INK} strokeWidth={2} /></g>}
     </g>
   );

@@ -9,6 +9,7 @@ import {track} from './timeline';
 import {environment} from './Environments';
 import {Character} from './Character';
 import {Chart, Figure, Headline, WorldMap, Tag} from './graphics';
+import {Door, placedItems} from './Objects';
 import type {Scene} from './types';
 
 export const DEPTH = {bg: 0.3, mid: 0.65, main: 1, fg: 1.35};
@@ -56,7 +57,7 @@ export const PaperScene: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
   const cam = track(scene.camera.map((k) => ({...k})), t, ['x', 'y', 'zoom']) as {x: number; y: number; zoom: number};
   const env = environment(scene.environment, t);
   const g = scene.graphics;
-  const chars = (layer: 'mid' | 'main' | 'fg') => scene.characters.filter((c) => (c.layer ?? 'main') === layer)
+  const chars = (layer: 'mid' | 'main' | 'fg') => scene.characters.filter((c) => (c.layer ?? 'main') === layer && t >= (c.enter ?? -Infinity))
     .map((c) => <Character key={c.id} c={c} t={t} groundY={layer === 'mid' ? env.midGroundY : env.groundY} />);
   const sc = env.screen;
   return (
@@ -64,6 +65,7 @@ export const PaperScene: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
       <g transform={layerTransform(cam, DEPTH.bg)}>{env.bg}</g>
       <g transform={layerTransform(cam, DEPTH.mid)} filter="url(#pb-shadow)">
         {env.mid}
+        {(scene.objects ?? []).filter((o) => o.type === 'door' && (o.layer ?? 'mid') === 'mid').map((o) => <Door key={o.id} o={o as never} t={t} />)}
         {sc && <svg x={sc.x} y={sc.y} width={sc.w} height={sc.h} viewBox={`0 0 ${sc.w} ${sc.h}`}><rect width={sc.w} height={sc.h} fill="#1f2a38" />
           {g.filter((x) => x.type === 'chart' && x.layer === 'screen').map((x, i) => <Chart key={i} g={x as never} t={t} />)}</svg>}
         {g.filter((x) => x.type === 'chart' && x.layer === 'mid').map((x, i) => <Chart key={i} g={x as never} t={t} />)}
@@ -71,6 +73,8 @@ export const PaperScene: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
       </g>
       <g transform={layerTransform(cam, DEPTH.main)}>
         {env.main}
+        {(scene.objects ?? []).filter((o) => o.type === 'door' && o.layer === 'main').map((o) => <Door key={o.id} o={o as never} t={t} />)}
+        {placedItems(scene, t, 'main')}
         {g.filter((x) => x.type === 'map').map((x, i) => <WorldMap key={i} g={x as never} t={t} />)}
         {g.filter((x) => x.type === 'chart' && x.layer === 'main').map((x, i) => <g key={i} filter="url(#pb-shadow)"><Chart g={x as never} t={t} /></g>)}
         <g filter="url(#pb-ink)"><g filter="url(#pb-shadow)">{chars('main')}</g></g>
@@ -81,6 +85,7 @@ export const PaperScene: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
         })}
       </g>
       <g transform={layerTransform(cam, DEPTH.fg)} filter="url(#pb-shadow)">{env.fg}
+        {placedItems(scene, t, 'fg')}
         <g filter="url(#pb-ink)">{chars('fg')}</g>
         {g.filter((x) => x.type === 'chart' && x.layer === 'fg').map((x, i) => <Chart key={i} g={x as never} t={t} />)}
       </g>

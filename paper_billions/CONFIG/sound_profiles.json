@@ -1,0 +1,15 @@
+{
+  "_doc": "Per-story sound design profiles. A scene's soundProfile (or the episode default) sets the music bed and layer gains. Gains are linear multipliers before final -14 LUFS mastering. Not every scene is dramatic: accents are sparse by design.",
+  "default": "business",
+  "layers": {"narration": 1.0, "music": 1.0, "character": 1.0, "ambience": 1.0, "action": 1.0, "transition": 1.0, "accent": 1.0},
+  "profiles": {
+    "business":      {"music": "MUSIC/BUSINESS/corporate-pulse.wav",       "musicVolume": 0.42, "duckTo": 0.32, "ambienceGain": 0.55, "sfxGain": 0.9,  "accentGain": 0.5, "transitionGain": 0.8},
+    "finance":       {"music": "MUSIC/DOCUMENTARY/paper-drone-d.wav",       "musicVolume": 0.45, "duckTo": 0.32, "ambienceGain": 0.55, "sfxGain": 0.95, "accentGain": 0.6, "transitionGain": 0.85},
+    "politics":      {"music": "MUSIC/DOCUMENTARY/paper-drone-d.wav",       "musicVolume": 0.4,  "duckTo": 0.3,  "ambienceGain": 0.6,  "sfxGain": 0.85, "accentGain": 0.5, "transitionGain": 0.75},
+    "war":           {"music": "MUSIC/TENSION/clock-pulse-a.wav",           "musicVolume": 0.42, "duckTo": 0.3,  "ambienceGain": 0.65, "sfxGain": 0.8,  "accentGain": 0.7, "transitionGain": 0.8},
+    "technology":    {"music": "MUSIC/BUSINESS/corporate-pulse.wav",       "musicVolume": 0.4,  "duckTo": 0.3,  "ambienceGain": 0.55, "sfxGain": 0.9,  "accentGain": 0.5, "transitionGain": 0.8},
+    "investigative": {"music": "MUSIC/TENSION/clock-pulse-a.wav",           "musicVolume": 0.42, "duckTo": 0.3,  "ambienceGain": 0.5,  "sfxGain": 0.9,  "accentGain": 0.65, "transitionGain": 0.75},
+    "success":       {"music": "MUSIC/SUCCESS/morning.wav",                 "musicVolume": 0.4,  "duckTo": 0.3,  "ambienceGain": 0.5,  "sfxGain": 0.9,  "accentGain": 0.55, "transitionGain": 0.9},
+    "failure":       {"music": "MUSIC/DOCUMENTARY/paper-drone-d.wav",       "musicVolume": 0.38, "duckTo": 0.28, "ambienceGain": 0.45, "sfxGain": 0.85, "accentGain": 0.7, "transitionGain": 0.7}
+  }
+}

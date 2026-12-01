@@ -34,3 +34,38 @@ Implemented in `engine/paper/Character.tsx`.
 
 ## Timeline synchronisation
 GSAP timelines are built paused and **seeked** to the frame time (`engine/paper/timeline.ts`). This is required because Remotion renders frames in parallel and out of order.
+
+
+## v2: character direction (2026-12-01)
+
+**New actions** (all blend in over 0.28 s):
+
+| Action | Pose | Contact frame / sound |
+|---|---|---|
+| `listen` | arms folded, slow nods | — |
+| `nod` / `shake-head` | head yes / no | — |
+| `shrug` | palms up | cloth |
+| `investigate` | lean in, hand at chin, scanning | — |
+| `observe` | hands behind back | — |
+| `present` | both hands open toward a board or chart | cloth |
+| `decide` | fist comes down at **+0.35 s** | desk knock |
+| `concern` | hand to neck, head down | cloth |
+| `type` | both hands typing | typing |
+| `sit` / `stand-up` | sits (hips drop 62 px); 0.6 s rise | chair + cloth |
+| `phone` | handset to ear | phone handling |
+| `sign` | writing | pen |
+| `open-door` | reach, then pull at +0.45 s | handle |
+| `pick-up` / `place` | bend toward the table; contact at **+0.35 s** | — |
+
+**Objects** (`scene.objects`):
+- `door` with `open` and `close` time ranges; the leaf swings and the doorway glows warm.
+- Items `doc`, `folder`, `briefcase` and `phone`, with appear and until times.
+- Characters can carry an item (`carry`). `place` with a `target` sets it on the desk at the contact frame.
+- `enter` hides a character until they come through a door.
+
+**Directing rules:**
+1. **Purpose:** every character on screen must have a narrative purpose (speaker, listener, decision-maker, witness, crowd reaction).
+2. **Conversations:** one character `talk`s or `present`s while the other `listen`s, then `nod`s, `shake-head`s or `investigate`s. Each response comes within about 0.5 s of the narration beat it reacts to.
+3. **Activity:** no static pose longer than about 4 s; switch to a related action (listen → nod → investigate).
+4. **Crowds:** mid-layer crowds react 0.2–0.3 s apart and only make sounds on big reactions (celebrate, shock).
+5. **Object handling:** a character goes to an object before using it (walk → stop → place). The sound engine makes the timing audible.
