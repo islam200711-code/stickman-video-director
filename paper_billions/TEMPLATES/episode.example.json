@@ -1,0 +1,632 @@
+{
+ "id": "TEST_000",
+ "title": "Paper Billions - visual identity test",
+ "format": {
+  "fps": 24,
+  "width": 1280,
+  "height": 720
+ },
+ "_note": "Visual test only. MERIDIAN, Victor Hale and Sen. Ruth Calder are fictional; chart data is labelled ILLUSTRATIVE. The only real-world claim on screen (US export controls on advanced chips to China) is sourced in ../research/sources.md.",
+ "narration": [
+  {
+   "scene": "s1-boardroom",
+   "file": "audio/vo/s1.mp3",
+   "start": 0.35,
+   "text": "Inside a boardroom... a single decision can move billions of dollars."
+  },
+  {
+   "scene": "s2-exchange",
+   "file": "audio/vo/s2.mp3",
+   "start": 6.05,
+   "text": "When a stock starts climbing, investors celebrate. But everyone wants to know who really holds the power."
+  },
+  {
+   "scene": "s3-map",
+   "file": "audio/vo/s3_tight.wav",
+   "start": 13.55,
+   "text": "Because the real story is rarely on the chart. It's on the map... where governments decide who can sell what, and to whom."
+  }
+ ],
+ "music": {
+  "file": "../../AUDIO/MUSIC/tension-bed-dmin.wav",
+  "volume": 0.5,
+  "duckTo": 0.38
+ },
+ "sfx": [
+  {
+   "name": "low-hit",
+   "start": 0.2,
+   "volume": 0.55
+  },
+  {
+   "name": "tick",
+   "start": 2.2,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 2.9,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 3.6,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 4.3,
+   "volume": 0.25
+  },
+  {
+   "name": "whoosh",
+   "start": 5.45,
+   "volume": 0.7
+  },
+  {
+   "name": "paper-slide",
+   "start": 5.6,
+   "volume": 0.6
+  },
+  {
+   "name": "tick",
+   "start": 7.0,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 7.8,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 8.6,
+   "volume": 0.25
+  },
+  {
+   "name": "tick",
+   "start": 9.4,
+   "volume": 0.25
+  },
+  {
+   "name": "riser",
+   "start": 11.5,
+   "volume": 0.4
+  },
+  {
+   "name": "paper-tear",
+   "start": 13.05,
+   "volume": 0.75
+  },
+  {
+   "name": "pen-scratch",
+   "start": 17.45,
+   "volume": 0.45
+  },
+  {
+   "name": "pen-scratch",
+   "start": 19.05,
+   "volume": 0.5
+  },
+  {
+   "name": "low-hit",
+   "start": 20.05,
+   "volume": 0.7
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1-boardroom",
+   "start": 0,
+   "environment": "boardroom",
+   "mood": "warm",
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 2.4,
+     "x": 700,
+     "y": 350,
+     "zoom": 1.08,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 5.8,
+     "x": 860,
+     "y": 320,
+     "zoom": 1.32,
+     "ease": "power2.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "path": [
+      {
+       "t": 0.1,
+       "x": -140
+      },
+      {
+       "t": 2.85,
+       "x": 540,
+       "ease": "power1.inOut"
+      }
+     ],
+     "actions": [
+      {
+       "t": 2.9,
+       "do": "explain"
+      },
+      {
+       "t": 4.6,
+       "do": "point"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "smug"
+      },
+      {
+       "t": 2.9,
+       "is": "focused"
+      }
+     ],
+     "label": {
+      "text": "THE CEO",
+      "t": 1.2,
+      "until": 3.6
+     }
+    },
+    {
+     "id": "senator",
+     "design": "senator_ruth_calder",
+     "path": [
+      {
+       "t": 0,
+       "x": 1160
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 2.4,
+       "do": "think"
+      },
+      {
+       "t": 4.4,
+       "do": "hold-doc"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      },
+      {
+       "t": 2.4,
+       "is": "worried"
+      }
+     ],
+     "lookAt": [
+      {
+       "t": 0.8,
+       "x": 0
+      }
+     ],
+     "label": {
+      "text": "THE SENATOR",
+      "t": 2.3,
+      "until": 4.6
+     }
+    }
+   ],
+   "graphics": [
+    {
+     "type": "chart",
+     "layer": "screen",
+     "x": 18,
+     "y": 16,
+     "w": 364,
+     "h": 218,
+     "data": [
+      10,
+      12,
+      11,
+      15,
+      14,
+      19,
+      18,
+      24,
+      28,
+      27,
+      35,
+      41
+     ],
+     "draw": [
+      1.6,
+      5.0
+     ],
+     "label": "DEAL VALUE",
+     "note": "ILLUSTRATIVE",
+     "count": {
+      "from": 0.1,
+      "to": 1.2,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2-exchange",
+   "start": 5.6,
+   "environment": "trading-floor",
+   "mood": "neutral",
+   "transitionIn": {
+    "type": "paper-slide",
+    "duration": 0.65
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 3.6,
+     "x": 780,
+     "y": 340,
+     "zoom": 1.16,
+     "ease": "power2.inOut"
+    },
+    {
+     "t": 6.6,
+     "x": 700,
+     "y": 360,
+     "zoom": 1.02,
+     "ease": "power2.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "t1",
+     "design": "anon_trader",
+     "layer": "mid",
+     "scale": 0.62,
+     "path": [
+      {
+       "t": 0,
+       "x": 90
+      }
+     ],
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 1.9,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "design": "anon_banker",
+     "layer": "mid",
+     "scale": 0.62,
+     "path": [
+      {
+       "t": 0,
+       "x": 330
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "talk"
+      },
+      {
+       "t": 2.1,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "design": "citizen_worker",
+     "layer": "mid",
+     "scale": 0.6,
+     "path": [
+      {
+       "t": 0,
+       "x": 1230
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 2.3,
+       "do": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "path": [
+      {
+       "t": 0.15,
+       "x": -150
+      },
+      {
+       "t": 2.2,
+       "x": 330,
+       "ease": "power1.inOut"
+      }
+     ],
+     "actions": [
+      {
+       "t": 2.3,
+       "do": "point"
+      },
+      {
+       "t": 5.9,
+       "do": "shock"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "happy"
+      },
+      {
+       "t": 2.3,
+       "is": "smug"
+      }
+     ]
+    },
+    {
+     "id": "senator",
+     "design": "senator_ruth_calder",
+     "path": [
+      {
+       "t": 3.6,
+       "x": 1460
+      },
+      {
+       "t": 5.4,
+       "x": 1150
+      }
+     ],
+     "actions": [
+      {
+       "t": 5.5,
+       "do": "hold-doc"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "focused"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "chart",
+     "layer": "main",
+     "x": 470,
+     "y": 150,
+     "w": 600,
+     "h": 360,
+     "data": [
+      42,
+      44,
+      43,
+      47,
+      52,
+      50,
+      58,
+      63,
+      61,
+      72,
+      80,
+      78,
+      92,
+      104,
+      118
+     ],
+     "draw": [
+      0.8,
+      4.8
+     ],
+     "label": "MERIDIAN \u00b7 SHARE PRICE",
+     "note": "ILLUSTRATIVE DATA",
+     "count": {
+      "from": 42,
+      "to": 118,
+      "prefix": "$"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3-map",
+   "start": 13.05,
+   "environment": "world-map",
+   "mood": "neutral",
+   "transitionIn": {
+    "type": "paper-tear",
+    "duration": 0.75
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": 640,
+     "y": 360,
+     "zoom": 1.0
+    },
+    {
+     "t": 3.4,
+     "x": 640,
+     "y": 350,
+     "zoom": 1.05,
+     "ease": "sine.inOut"
+    },
+    {
+     "t": 6.2,
+     "x": 620,
+     "y": 330,
+     "zoom": 1.2,
+     "ease": "power2.inOut"
+    },
+    {
+     "t": 9.5,
+     "x": 660,
+     "y": 330,
+     "zoom": 1.24,
+     "ease": "sine.inOut"
+    }
+   ],
+   "characters": [
+    {
+     "id": "senator",
+     "design": "senator_ruth_calder",
+     "layer": "fg",
+     "scale": 1.05,
+     "y": 790,
+     "path": [
+      {
+       "t": 0,
+       "x": 250
+      }
+     ],
+     "facing": 1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 4.2,
+       "do": "point"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "focused"
+      }
+     ]
+    },
+    {
+     "id": "ceo",
+     "design": "ceo_victor_hale",
+     "layer": "fg",
+     "scale": 1.05,
+     "y": 790,
+     "path": [
+      {
+       "t": 0,
+       "x": 1040
+      }
+     ],
+     "facing": -1,
+     "actions": [
+      {
+       "t": 0,
+       "do": "idle"
+      },
+      {
+       "t": 6.95,
+       "do": "shock"
+      }
+     ],
+     "expressions": [
+      {
+       "t": 0,
+       "is": "neutral"
+      }
+     ]
+    }
+   ],
+   "graphics": [
+    {
+     "type": "map",
+     "focus": [
+      170,
+      20
+     ],
+     "highlight": [
+      {
+       "id": "840",
+       "color": "#3C5A80",
+       "label": "UNITED STATES",
+       "at": 3.6
+      },
+      {
+       "id": "156",
+       "color": "#C8372D",
+       "label": "CHINA",
+       "at": 4.3
+      }
+     ],
+     "routes": [
+      {
+       "from": [
+        -122.4,
+        37.8
+       ],
+       "to": [
+        121.5,
+        31.2
+       ],
+       "color": "#C99A3B",
+       "dashed": true,
+       "draw": [
+        4.4,
+        7.6
+       ],
+       "ship": true
+      }
+     ],
+     "barrier": {
+      "a": [
+       -176,
+       52
+      ],
+      "b": [
+       -168,
+       18
+      ],
+      "draw": [
+       5.95,
+       6.9
+      ],
+      "label": "EXPORT CONTROLS"
+     }
+    }
+   ]
+  }
+ ],
+ "end": 22.6
+}

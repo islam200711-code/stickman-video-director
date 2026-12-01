@@ -1,0 +1,12 @@
+# PAPER BILLIONS — production log
+
+Append-only. Written by `engine/scripts/paper.ts`; manual entries marked (manual).
+
+- 2026-12-01T08:41:46.296Z · TEST_000 · build ok: 3 scenes, 22.6s, 10 captions, 16 sfx
+- 2026-12-01T08:42:28.202Z · TEST_000 · build ok: 3 scenes, 22.6s, 10 captions, 16 sfx
+- 2026-12-01T08:43:22.504Z · TEST_000 · build ok: 3 scenes, 22.6s, 10 captions, 16 sfx
+- 2026-12-01T08:44:44.549Z · TEST_000 · build ok: 3 scenes, 22.6s, 10 captions, 16 sfx
+- 2026-12-01T08:47:49.064Z · TEST_000 · render ok in 184s → EPISODES/TEST_000/final/TEST_000.mp4
+- 2026-12-01T08:47:57.601Z · TEST_000 · qc FAIL 11/12 (I=-14.7 LUFS, TP=-1.4 dBTP)
+- 2026-12-01T08:48:11.294Z · TEST_000 · qc PASS 12/12 (I=-14.7 LUFS, TP=-1.4 dBTP)
+- 2026-12-01 · TEST_000 · (manual) ElevenLabs narration generated: voice Christian (KMLpM4tgKxYUlv81Ue0p), eleven_v4, 3 segments, ~305 chars; s3 pause 3.30–3.83s removed → s3_tight.wav

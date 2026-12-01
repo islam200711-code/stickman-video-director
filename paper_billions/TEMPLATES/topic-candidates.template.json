@@ -1,0 +1,16 @@
+{
+  "researched_at": "YYYY-MM-DD",
+  "sources_checked": ["reuters.com", "apnews.com", "..."],
+  "candidates": [
+    {
+      "rank": 1,
+      "title": "", "subject": "", "category": "1-12 (see STORYTELLING_BIBLE)",
+      "why_now": "", "event_date": "YYYY-MM-DD", "interesting_because": "", "main_conflict": "",
+      "strongest_evidence": [{"claim": "", "status": "confirmed|claimed|disputed|unknown", "sources": [{"outlet": "", "url": "", "published": "YYYY-MM-DD"}]}],
+      "storytelling_potential": "", "visual_opportunities": [], "recommended_length": "12-20 min | Short 45-60 s",
+      "thumbnail_concept": "",
+      "score": {"relevance": 0, "public_interest": 0, "storytelling": 0, "impact": 0, "visual": 0, "competition": 0, "total": 0},
+      "evidence_gate": "pass|fail"
+    }
+  ]
+}

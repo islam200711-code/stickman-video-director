@@ -1,0 +1,4 @@
+# generated media (re-creatable with engine/scripts/paper.ts)
+EPISODES/*/renders/
+EPISODES/*/scenes/
+EPISODES/*/final/

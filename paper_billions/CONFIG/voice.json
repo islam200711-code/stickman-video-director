@@ -1,0 +1,34 @@
+{
+  "_doc": "PAPER BILLIONS narrator configuration. Never put API keys here. ElevenLabs access goes through the connected ElevenLabs MCP connector (account-level auth) or, for scripted use, the ELEVENLABS_API_KEY environment variable / environment network secret.",
+  "provider": "elevenlabs",
+  "narrator": {
+    "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+    "voice_name": "Christian - Warm Documentary Narrator (ElevenLabs library voice)",
+    "why": "Mature American baritone, conversational authority, controlled emotion: fits investigative journalism plus premium business storytelling.",
+    "alternates": [
+      {"voice_id": "GQQpeRnV5mCWTgxKhGo5", "voice_name": "Ryan - American Documentary Narrator", "use": "lighter, faster explainers / Shorts"},
+      {"voice_id": "ZuYe1w4DF55rHtH80pN1", "voice_name": "Michael - Deep Documentary Narrator", "use": "war, collapse, crisis episodes"}
+    ],
+    "model_id": "eleven_v4",
+    "generations_per_segment": 1,
+    "language": "en-US"
+  },
+  "delivery_rules": [
+    "One audio file per scene segment: EPISODES/<EP>/audio/vo/s<N>.mp3 (never regenerate an approved file; re-generate only failed/changed segments).",
+    "Use '...' and [pause] tags for pauses before revelations; keep tags sparse.",
+    "Write numbers the way they should be spoken when ambiguity exists: '$1.2B' -> 'one point two billion dollars'; years as words only if mispronounced.",
+    "Acronyms: spell out on first use if the voice reads them as words (e.g. 'S-E-C' vs 'SEC').",
+    "Character dialogue voices only when real dialogue improves the story; never clone a real person's voice."
+  ],
+  "pronunciation_dictionary": {
+    "Nvidia": "en-VID-ee-uh",
+    "Huawei": "WAH-way",
+    "Xi Jinping": "shee jin-ping",
+    "TSMC": "T-S-M-C"
+  },
+  "budget": {
+    "note": "Creator tier: ~127k characters/month. TEST_000 used ~305 characters (3 segments). A 15-minute episode is ~13-15k characters.",
+    "cost_check": "Before each episode, run account_get_usage and estimate characters = len(script)."
+  },
+  "post": {"trim_silence_over_s": 0.9, "loudness_target_lufs": -14, "true_peak_dbtp": -1.5}
+}

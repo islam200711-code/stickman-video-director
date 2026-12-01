@@ -3,8 +3,10 @@ import {Composition} from 'remotion';
 import {StickmanVideo} from './StickmanVideo';
 import {VideoSpec, resolution, totalFrames, type VideoSpecInput} from '../schema/scene';
 import demo from './demo-spec.json';
+import {PaperVideo} from '../paper/PaperVideo';
+import type {PaperSpec} from '../paper/types';
 
-export const RemotionRoot: React.FC = () => (
+export const RemotionRoot: React.FC = () => (<>
   <Composition
     id="StickmanVideo"
     component={StickmanVideo}
@@ -15,4 +17,12 @@ export const RemotionRoot: React.FC = () => (
       return {durationInFrames: totalFrames(spec), fps: spec.format.fps, ...resolution(spec.format)};
     }}
   />
-);
+  {/* PAPER BILLIONS — independent editorial style; does not touch StickmanVideo */}
+  <Composition
+    id="PaperBillions"
+    component={PaperVideo}
+    defaultProps={{spec: {id: 'empty', title: '', fps: 24, width: 1280, height: 720, duration: 1, scenes: [{id: 's', start: 0, duration: 1, environment: 'paper-studio', camera: [{t: 0, x: 640, y: 360, zoom: 1}], characters: [], graphics: []}], captions: [], audio: {vo: [], sfx: []}} as PaperSpec}}
+    durationInFrames={24} fps={24} width={1280} height={720}
+    calculateMetadata={({props}) => ({durationInFrames: Math.round(props.spec.duration * props.spec.fps), fps: props.spec.fps, width: props.spec.width, height: props.spec.height})}
+  />
+</>);
